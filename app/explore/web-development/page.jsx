@@ -527,8 +527,43 @@ const RELATED_CAREERS = [
   }
 ]
 
+const HERO_ROW = [
+  {
+      quantity: '12+',
+      type:'Free courses'
+  },
+  {
+      quantity: '5+',
+      type:'Bootcamps'
+  },
+  {
+      quantity: '8+',
+      type:'Internship'
+  },
+  {
+      quantity: '4+',
+      type:'Scholarships'
+  }
+]
 
-
+// const JUNIOR_MARKET_BREAKDOWN = [
+//   {
+//     title:'Employer Requirements',
+//     content: currentCareer.juniorMarket.requirements.join(' • ')
+//   },
+//   {
+//     title:'Portfolio Expectations',
+//     content: currentCareer.juniorMarket.portfolioExpectations
+//   },
+//   {
+//     title:'Remote Opportunities',
+//     content: currentCareer.juniorMarket.remoteAvailability
+//   },
+//   {
+//     title:'Common Beginner Challenge',
+//     content: currentCareer.juniorMarket.beginnerChallenges
+//   }
+// ]
 
 
 
@@ -545,6 +580,25 @@ export default function WebDevelopmentCategoryPage() {
   const currentCareer = useMemo(() => {
     return CAREER_PATHS.find((c) => c.id === selectedCareerId) || CAREER_PATHS[0];
   }, [selectedCareerId]);
+
+  const JUNIOR_MARKET_BREAKDOWN = [
+  {
+    title:'Employer Requirements',
+    content: currentCareer.juniorMarket.requirements.join(' • ')
+  },
+  {
+    title:'Portfolio Expectations',
+    content: currentCareer.juniorMarket.portfolioExpectations
+  },
+  {
+    title:'Remote Opportunities',
+    content: currentCareer.juniorMarket.remoteAvailability
+  },
+  {
+    title:'Common Beginner Challenge',
+    content: currentCareer.juniorMarket.beginnerChallenges
+  }
+]
 
   // Filtered Opportunities
   const filteredOpportunities = useMemo(() => {
@@ -568,7 +622,7 @@ export default function WebDevelopmentCategoryPage() {
     });
   }, [oppTab, priceFilter, locationFilter]);
 
-
+  
 
   return (
     <div className="min-h-screen bg-[#F4F7FC] dark:bg-slate-900 text-slate-900 dark:text-slate-100 font-sans transition-colors duration-200">
@@ -611,22 +665,15 @@ export default function WebDevelopmentCategoryPage() {
 
               {/* Statistics Row */}
               <div className="pt-4 grid grid-cols-2 sm:grid-cols-4 gap-4">
-                <div className="bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700/70 p-3.5 rounded-xl text-center">
-                  <span className="block text-xl font-bold text-indigo-600 dark:text-indigo-400">12+</span>
-                  <span className="text-xs text-slate-500 dark:text-slate-400 font-medium">Free Courses</span>
-                </div>
-                <div className="bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700/70 p-3.5 rounded-xl text-center">
-                  <span className="block text-xl font-bold text-emerald-600 dark:text-emerald-400">5+</span>
-                  <span className="text-xs text-slate-500 dark:text-slate-400 font-medium">Bootcamps</span>
-                </div>
-                <div className="bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700/70 p-3.5 rounded-xl text-center">
-                  <span className="block text-xl font-bold text-blue-600 dark:text-blue-400">8+</span>
-                  <span className="text-xs text-slate-500 dark:text-slate-400 font-medium">Internships</span>
-                </div>
-                <div className="bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700/70 p-3.5 rounded-xl text-center">
-                  <span className="block text-xl font-bold text-amber-600 dark:text-amber-400">4+</span>
-                  <span className="text-xs text-slate-500 dark:text-slate-400 font-medium">Scholarships</span>
-                </div>
+                {
+                  HERO_ROW.map(row=>(
+                    <div key={row.type} className="bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700/70 p-3.5 rounded-xl text-center">
+                      <span className="block text-xl font-bold text-indigo-600 dark:text-indigo-400">{row.quantity}</span>
+                      <span className="text-xs text-slate-500 dark:text-slate-400 font-medium">{row.type}</span>
+                    </div>
+                  ))
+                }
+
               </div>
 
             </div>
@@ -943,34 +990,18 @@ export default function WebDevelopmentCategoryPage() {
             <h4 className="text-lg font-bold text-slate-900 dark:text-white">Junior Job Market Insights</h4>
             
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4 text-xs">
-              
-              <div className="p-4 rounded-xl bg-slate-50 dark:bg-slate-900/50 border border-slate-200/80 dark:border-slate-700/80 space-y-2">
-                <span className="font-bold text-slate-900 dark:text-white block">Employer Requirements</span>
-                <p className="text-slate-600 dark:text-slate-300 leading-relaxed">
-                  {currentCareer.juniorMarket.requirements.join(' • ')}
-                </p>
-              </div>
 
-              <div className="p-4 rounded-xl bg-slate-50 dark:bg-slate-900/50 border border-slate-200/80 dark:border-slate-700/80 space-y-2">
-                <span className="font-bold text-slate-900 dark:text-white block">Portfolio Expectations</span>
-                <p className="text-slate-600 dark:text-slate-300 leading-relaxed">
-                  {currentCareer.juniorMarket.portfolioExpectations}
-                </p>
-              </div>
+              {
+                JUNIOR_MARKET_BREAKDOWN.map(current=>(
 
-              <div className="p-4 rounded-xl bg-slate-50 dark:bg-slate-900/50 border border-slate-200/80 dark:border-slate-700/80 space-y-2">
-                <span className="font-bold text-slate-900 dark:text-white block">Remote Opportunities</span>
-                <p className="text-slate-600 dark:text-slate-300 leading-relaxed">
-                  {currentCareer.juniorMarket.remoteAvailability}
-                </p>
-              </div>
-
-              <div className="p-4 rounded-xl bg-slate-50 dark:bg-slate-900/50 border border-slate-200/80 dark:border-slate-700/80 space-y-2">
-                <span className="font-bold text-slate-900 dark:text-white block">Common Beginner Challenge</span>
-                <p className="text-slate-600 dark:text-slate-300 leading-relaxed">
-                  {currentCareer.juniorMarket.beginnerChallenges}
-                </p>
-              </div>
+                  <div key={current.title} className="p-4 rounded-xl bg-slate-50 dark:bg-slate-900/50 border border-slate-200/80 dark:border-slate-700/80 space-y-2">
+                    <span className="font-bold text-slate-900 dark:text-white block">{current.title}</span>
+                    <p className="text-slate-600 dark:text-slate-300 leading-relaxed">
+                      {current.content}
+                    </p>
+                  </div>
+                ))
+              }
 
             </div>
           </div>

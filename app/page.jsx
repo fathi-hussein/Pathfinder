@@ -57,7 +57,7 @@ function Page() {
             {/* Buttons */}
             <div className="flex flex-wrap items-center gap-4 mt-9">
               <a
-                href="#explore"
+                href="/explore"
                 className="inline-flex items-center gap-3 bg-blue-600 hover:bg-blue-700 text-white font-semibold px-7 py-4 rounded-lg transition-colors duration-200"
               >
                 Explore Opportunities
@@ -65,7 +65,7 @@ function Page() {
               </a>
 
               <a
-                href="#about"
+                href="/About"
                 className="inline-flex items-center gap-2 text-slate-700 dark:text-slate-200 hover:text-blue-600 dark:hover:text-blue-400 font-semibold transition-colors duration-200"
               >
                 Learn More

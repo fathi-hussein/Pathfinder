@@ -13,13 +13,13 @@ import {
   Sparkles,
   HelpCircle
 } from 'lucide-react';
-
+import emailjs from '@emailjs/browser';
 /**
  * Pathfinder Simplified Contact Page
  * Fully responsive, light/dark mode compatible, and integrated with Formspree.
  */
 
-const FORMSPREE_ENDPOINT = "https://formspree.io/f/YOUR_FORMSPREE_ENDPOINT";
+
 
 const SOCIAL_LINKS = {
   email: "mailto:fathi.hussein.dev@gmail.com",
@@ -212,56 +212,128 @@ export default function ContactPage() {
     setTouched(prev => ({ ...prev, [field]: true }));
   };
 
-  const handleSubmit = async (e) => {
-    e.preventDefault();
-    setTouched({ name: true, email: true, subject: true, message: true });
+  // const handleSubmit = async (e) => {
+  //   e.preventDefault();
+  //   setTouched({ name: true, email: true, subject: true, message: true });
 
-    if (!isNameValid || !isEmailValid || !isSubjectValid || !isMessageValid) {
-      return;
+  //   if (!isNameValid || !isEmailValid || !isSubjectValid || !isMessageValid) {
+  //     return;
+  //   }
+
+  //   setSubmitting(true);
+  //   setErrorMessage('');
+
+  //   try {
+  //     const response = await fetch(FORMSPREE_ENDPOINT, {
+  //       method: 'POST',
+  //       headers: {
+  //         'Content-Type': 'application/json',
+  //         'Accept': 'application/json'
+  //       },
+  //       body: JSON.stringify({
+  //         name: formData.name,
+  //         email: formData.email,
+  //         enquiryType: formData.enquiryType,
+  //         subject: formData.subject,
+  //         message: formData.message
+  //       })
+  //     });
+
+  //     if (response.ok) {
+  //       setSuccess(true);
+  //       setFormData({
+  //         name: '',
+  //         email: '',
+  //         enquiryType: 'General question',
+  //         subject: '',
+  //         message: ''
+  //       });
+  //       setTouched({ name: false, email: false, subject: false, message: false });
+  //     } else {
+  //       const data = await response.json();
+  //       if (data && data.errors) {
+  //         setErrorMessage(data.errors.map(err => err.message).join(', '));
+  //       } else {
+  //         setErrorMessage('Failed to send message. Please check your network connection or try again later.');
+  //       }
+  //     }
+  //   } catch (err) {
+  //     setErrorMessage('An unexpected error occurred. Please check your connection and try again.');
+  //   } finally {
+  //     setSubmitting(false);
+  //   }
+  // };
+
+
+const handleSubmit = async (e) => {
+  e.preventDefault();
+
+  setTouched({
+    name: true,
+    email: true,
+    subject: true,
+    message: true
+  });
+
+  if (!isNameValid || !isEmailValid || !isSubjectValid || !isMessageValid) {
+    return;
+  }
+
+  setSubmitting(true);
+  setErrorMessage('');
+
+  try {
+    const serviceId = process.env.NEXT_PUBLIC_EMAILJS_SERVICE_ID;
+    const templateId = process.env.NEXT_PUBLIC_EMAILJS_TEMPLATE_ID;
+    const publicKey = process.env.NEXT_PUBLIC_EMAILJS_PUBLIC_KEY;
+
+    if (!serviceId || !templateId || !publicKey) {
+      throw new Error('EmailJS configuration is missing.');
     }
 
-    setSubmitting(true);
-    setErrorMessage('');
-
-    try {
-      const response = await fetch(FORMSPREE_ENDPOINT, {
-        method: 'POST',
-        headers: {
-          'Content-Type': 'application/json',
-          'Accept': 'application/json'
-        },
-        body: JSON.stringify({
-          name: formData.name,
-          email: formData.email,
-          enquiryType: formData.enquiryType,
-          subject: formData.subject,
-          message: formData.message
-        })
-      });
-
-      if (response.ok) {
-        setSuccess(true);
-        setFormData({
-          name: '',
-          email: '',
-          enquiryType: 'General question',
-          subject: '',
-          message: ''
-        });
-        setTouched({ name: false, email: false, subject: false, message: false });
-      } else {
-        const data = await response.json();
-        if (data && data.errors) {
-          setErrorMessage(data.errors.map(err => err.message).join(', '));
-        } else {
-          setErrorMessage('Failed to send message. Please check your network connection or try again later.');
-        }
+    await emailjs.send(
+      serviceId,
+      templateId,
+      {
+        name: formData.name,
+        email: formData.email,
+        enquiryType: formData.enquiryType,
+        subject: formData.subject,
+        message: formData.message
+      },
+      {
+        publicKey: publicKey
       }
-    } catch (err) {
-      setErrorMessage('An unexpected error occurred. Please check your connection and try again.');
-    } finally {
-      setSubmitting(false);
-    }
+    );
+
+    setSuccess(true);
+
+    setFormData({
+      name: '',
+      email: '',
+      enquiryType: 'General question',
+      subject: '',
+      message: ''
+    });
+
+    setTouched({
+      name: false,
+      email: false,
+      subject: false,
+      message: false
+    });
+
+  } catch (err) {
+    console.error('EmailJS error:', err);
+
+    setErrorMessage(
+      err?.text || err?.message ||
+      'Failed to send message. Please try again later.'
+    );
+
+  } finally {
+    setSubmitting(false);
+  }
   };
 
   return (

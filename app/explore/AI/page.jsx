@@ -681,6 +681,24 @@ const FAQ_ITEMS = [
   { q: 'How important are projects and practical experience?', a: 'Crucial. In the AI job market, hiring managers prioritize deployed GitHub projects, Kaggle notebooks, and proof of shipping applications over theoretical certificates.' }
 ];
 
+// ==========================================
+// OTHER CATERGORIES DATASET
+// ==========================================
+const RELATED_CAREER = [
+  {
+    title:'Frontend & Backend' ,
+    desc: 'Build responsive UIs, full-stack apps, and server REST APIs.'
+  },
+  {
+    title: 'Security & Defense',
+    desc: 'Netword security, ethical hacking, and vulnerability testing.'
+  },
+  {
+    title:'Analytics & Python' ,
+    desc: 'Data analysis, statistical modeling, and business insights.'
+  }
+]
+
 export default function ArtificialIntelligencePage() {
   const [selectedCareerId, setSelectedCareerId] = useState('machine-learning-engineer');
   const [openFaqIndex, setOpenFaqIndex] = useState(0);
@@ -768,49 +786,6 @@ export default function ArtificialIntelligencePage() {
 
             </div>
 
-            {/* Right Sophisticated Visual */}
-            <div className="lg:col-span-5 flex justify-center">
-              <div className="w-full max-w-md bg-slate-100 dark:bg-slate-800/90 border border-slate-200 dark:border-slate-700/80 rounded-2xl p-6 shadow-xl space-y-4">
-                <div className="flex items-center justify-between pb-3 border-b border-slate-200 dark:border-slate-700/60">
-                  <div className="flex items-center gap-2">
-                    <div className="w-3 h-3 rounded-full bg-rose-500/80" />
-                    <div className="w-3 h-3 rounded-full bg-amber-500/80" />
-                    <div className="w-3 h-3 rounded-full bg-emerald-500/80" />
-                  </div>
-                  <span className="text-xs font-mono text-slate-500 dark:text-slate-400">pathfinder_ai.neural_cluster</span>
-                </div>
-
-                <div className="space-y-2.5">
-                  <div className="p-3 bg-white dark:bg-slate-900/90 rounded-xl border border-slate-200 dark:border-slate-700/60 flex items-center gap-3">
-                    <Cpu className="w-5 h-5 text-blue-600 dark:text-blue-400 shrink-0" />
-                    <div className="text-xs">
-                      <p className="font-semibold text-slate-900 dark:text-white">Machine Learning & MLOps</p>
-                      <p className="text-slate-500 dark:text-slate-400">Pipelines, TensorFlow, PyTorch, Docker</p>
-                    </div>
-                  </div>
-
-                  <div className="p-3 bg-white dark:bg-slate-900/90 rounded-xl border border-slate-200 dark:border-slate-700/60 flex items-center gap-3">
-                    <Sparkles className="w-5 h-5 text-indigo-600 dark:text-indigo-400 shrink-0" />
-                    <div className="text-xs">
-                      <p className="font-semibold text-slate-900 dark:text-white">Generative AI & LLMs</p>
-                      <p className="text-slate-500 dark:text-slate-400">RAG, LangChain, Vector Databases</p>
-                    </div>
-                  </div>
-
-                  <div className="p-3 bg-white dark:bg-slate-900/90 rounded-xl border border-slate-200 dark:border-slate-700/60 flex items-center gap-3">
-                    <Database className="w-5 h-5 text-emerald-600 dark:text-emerald-400 shrink-0" />
-                    <div className="text-xs">
-                      <p className="font-semibold text-slate-900 dark:text-white">Data Science & Analytics</p>
-                      <p className="text-slate-500 dark:text-slate-400">Pandas, SQL, Statistics, Visualization</p>
-                    </div>
-                  </div>
-                </div>
-
-                <div className="pt-2 text-[11px] text-slate-500 dark:text-slate-400 text-center flex items-center justify-center gap-1.5">
-                  <Brain className="w-3.5 h-3.5 text-blue-600 dark:text-blue-400" /> Verified Pathfinder Intelligence Directory (2026)
-                </div>
-              </div>
-            </div>
 
           </div>
 
@@ -1041,18 +1016,22 @@ export default function ArtificialIntelligencePage() {
                   <span className="text-[10px] text-slate-400 font-mono">Verified 2026</span>
                 </div>
                 <div className="space-y-2.5 text-xs">
+
                   <div className="flex justify-between items-center py-1">
                     <span className="text-slate-500 dark:text-slate-400">Junior (0-2 yrs):</span>
                     <span className="font-bold text-slate-900 dark:text-white">{currentCareer.salary.international.junior}</span>
                   </div>
+                  
                   <div className="flex justify-between items-center py-1 border-t border-slate-100 dark:border-slate-800">
                     <span className="text-slate-500 dark:text-slate-400">Mid-Level (2-5 yrs):</span>
                     <span className="font-bold text-blue-600 dark:text-blue-400">{currentCareer.salary.international.mid}</span>
                   </div>
+
                   <div className="flex justify-between items-center py-1 border-t border-slate-100 dark:border-slate-800">
                     <span className="text-slate-500 dark:text-slate-400">Senior (5+ yrs):</span>
                     <span className="font-bold text-emerald-600 dark:text-emerald-400">{currentCareer.salary.international.senior}</span>
                   </div>
+
                 </div>
                 <p className="text-[10px] text-slate-400 pt-2 border-t border-slate-100 dark:border-slate-800 italic">
                   Source: {currentCareer.salary.international.source}
@@ -1398,37 +1377,8 @@ export default function ArtificialIntelligencePage() {
         </div>
       </section>
 
-      {/* 9. RELATED CAREER CATEGORIES */}
-      {/* <section className="bg-slate-900 text-white py-12 px-4 sm:px-6 lg:px-8">
-        <div className="max-w-6xl mx-auto space-y-6">
-          <div className="flex items-center justify-between">
-            <div>
-              <h3 className="text-xl font-bold">Explore Other Pathfinder Categories</h3>
-              <p className="text-xs text-slate-400 mt-0.5">Compare artificial intelligence with adjacent technical disciplines.</p>
-            </div>
-          </div>
-
-          <div className="grid grid-cols-1 sm:grid-cols-3 gap-5">
-            <a href="/explore/web-development" className="p-5 rounded-2xl bg-slate-800 border border-slate-700/80 hover:border-blue-500 transition group">
-              <span className="text-xs text-blue-400 font-semibold block">Frontend & Backend</span>
-              <h4 className="font-bold text-white text-base mt-1 group-hover:text-blue-300 transition">Web Development →</h4>
-              <p className="text-xs text-slate-400 mt-1">Build responsive UIs, full-stack apps, and server REST APIs.</p>
-            </a>
-
-            <a href="/explore/cyber-security" className="p-5 rounded-2xl bg-slate-800 border border-slate-700/80 hover:border-blue-500 transition group">
-              <span className="text-xs text-blue-400 font-semibold block">Security & Defense</span>
-              <h4 className="font-bold text-white text-base mt-1 group-hover:text-blue-300 transition">Cybersecurity →</h4>
-              <p className="text-xs text-slate-400 mt-1">Network security, ethical hacking, and vulnerability testing.</p>
-            </a>
-
-            <a href="/explore/data-science" className="p-5 rounded-2xl bg-slate-800 border border-slate-700/80 hover:border-blue-500 transition group">
-              <span className="text-xs text-blue-400 font-semibold block">Analytics & Python</span>
-              <h4 className="font-bold text-white text-base mt-1 group-hover:text-blue-300 transition">Data Science →</h4>
-              <p className="text-xs text-slate-400 mt-1">Data analysis, statistical modeling, and business insights.</p>
-            </a>
-          </div>
-        </div>
-      </section> */}
+      
+        
 
       {/* RELATED CAREER CATEGORIES */}
       <section className="bg-white dark:bg-slate-900 text-slate-900 dark:text-white py-12 px-4 sm:px-6 lg:px-8 border-t border-slate-200 dark:border-slate-800 transition-colors">
@@ -1441,23 +1391,15 @@ export default function ArtificialIntelligencePage() {
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-5">
-            <a href="/explore/web-development" className="p-5 rounded-2xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700/80 hover:border-blue-500 transition group">
-              <span className="text-xs text-blue-600 dark:text-blue-400 font-semibold block">Frontend & Backend</span>
+
+            {RELATED_CAREER.map(catergory=>(
+            <a key={catergory.title} href="/explore/web-development" className="p-5 rounded-2xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700/80 hover:border-blue-500 transition group">
+              <span className="text-xs text-blue-600 dark:text-blue-400 font-semibold block">{catergory.title}</span>
               <h4 className="font-bold text-slate-900 dark:text-white text-base mt-1 group-hover:text-blue-600 dark:group-hover:text-blue-300 transition">Web Development →</h4>
-              <p className="text-xs text-slate-600 dark:text-slate-400 mt-1">Build responsive UIs, full-stack apps, and server REST APIs.</p>
+              <p className="text-xs text-slate-600 dark:text-slate-400 mt-1">{catergory.desc}</p>
             </a>
+            ))}
 
-            <a href="/explore/cyber-security" className="p-5 rounded-2xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700/80 hover:border-blue-500 transition group">
-              <span className="text-xs text-blue-600 dark:text-blue-400 font-semibold block">Security & Defense</span>
-              <h4 className="font-bold text-slate-900 dark:text-white text-base mt-1 group-hover:text-blue-600 dark:group-hover:text-blue-300 transition">Cybersecurity →</h4>
-              <p className="text-xs text-slate-600 dark:text-slate-400 mt-1">Network security, ethical hacking, and vulnerability testing.</p>
-            </a>
-
-            <a href="/explore/data-science" className="p-5 rounded-2xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700/80 hover:border-blue-500 transition group">
-              <span className="text-xs text-blue-600 dark:text-blue-400 font-semibold block">Analytics & Python</span>
-              <h4 className="font-bold text-slate-900 dark:text-white text-base mt-1 group-hover:text-blue-600 dark:group-hover:text-blue-300 transition">Data Science →</h4>
-              <p className="text-xs text-slate-600 dark:text-slate-400 mt-1">Data analysis, statistical modeling, and business insights.</p>
-            </a>
           </div>
         </div>
       </section>

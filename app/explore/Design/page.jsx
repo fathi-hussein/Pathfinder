@@ -695,6 +695,27 @@ const DESIGN_FAQS = [
   { q: 'Can AI replace designers?', a: 'AI automates repetitive layout tasks and generates inspiration, but it cannot empathize with local users, conduct ethnographic interviews, or navigate complex business stakeholder politics.' }
 ];
 
+const RELATED_CAREERS = [
+  {
+    id:1,
+    title:'Frontend & Backend',
+    name:'Web Development →',
+    desc:'Build applications, responsive UIs, and server REST APIs.'
+  },
+  {
+    id:2,
+    title:'Data & Intelligence',
+    name:'Artificial Interligence →',
+    desc:'Machine learning models, prompt engineering, and LLM APIs.'
+  },
+  {
+    id:3,
+    title:'Analytics & Python',
+    name:'Data Science →',
+    desc:'Data analysis, statistical modeling, and business insights.'
+  }
+]
+
 export default function DesignCategoryPage() {
   const [selectedCareerId, setSelectedCareerId] = useState('ui-designer');
   const [openFaqIndex, setOpenFaqIndex] = useState(0);
@@ -761,20 +782,6 @@ export default function DesignCategoryPage() {
                 Design combines creativity, visual communication, user research, usability, and rigorous problem-solving. Master Figma, user empathy, and interaction design to build digital products people love.
               </p>
 
-              {/* Search input for finding design resources */}
-              <div className="pt-2 relative max-w-lg">
-                <div className="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none text-slate-400">
-                  <Search className="w-4 h-4" />
-                </div>
-                <input
-                  type="text"
-                  value={searchQuery}
-                  onChange={(e) => setSearchQuery(e.target.value)}
-                  placeholder="Search design resources, tools, courses..."
-                  className="w-full pl-10 pr-4 py-3 bg-slate-50 dark:bg-slate-800/90 border border-slate-200 dark:border-slate-700 rounded-xl text-sm text-slate-900 dark:text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-blue-500 transition shadow-2xs"
-                />
-              </div>
-
               {/* Compact Overview Stats */}
               <div className="pt-2 grid grid-cols-2 sm:grid-cols-4 gap-4">
                 <div className="bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700/70 p-3.5 rounded-xl text-center">
@@ -797,49 +804,7 @@ export default function DesignCategoryPage() {
 
             </div>
 
-            {/* Right Visual Highlight */}
-            <div className="lg:col-span-5 flex justify-center">
-              <div className="w-full max-w-md bg-slate-100 dark:bg-slate-800/90 border border-slate-200 dark:border-slate-700/80 rounded-2xl p-6 shadow-xl space-y-4">
-                <div className="flex items-center justify-between pb-3 border-b border-slate-200 dark:border-slate-700/60">
-                  <div className="flex items-center gap-2">
-                    <div className="w-3 h-3 rounded-full bg-rose-500/80" />
-                    <div className="w-3 h-3 rounded-full bg-amber-500/80" />
-                    <div className="w-3 h-3 rounded-full bg-emerald-500/80" />
-                  </div>
-                  <span className="text-xs font-mono text-slate-500 dark:text-slate-400">pathfinder_design.figma_frame</span>
-                </div>
-
-                <div className="space-y-2.5">
-                  <div className="p-3 bg-white dark:bg-slate-900/90 rounded-xl border border-slate-200 dark:border-slate-700/60 flex items-center gap-3">
-                    <Monitor className="w-5 h-5 text-blue-600 dark:text-blue-400 shrink-0" />
-                    <div className="text-xs">
-                      <p className="font-semibold text-slate-900 dark:text-white">UI & Visual Interfaces</p>
-                      <p className="text-slate-500 dark:text-slate-400">Figma auto-layout, tokens & design systems</p>
-                    </div>
-                  </div>
-
-                  <div className="p-3 bg-white dark:bg-slate-900/90 rounded-xl border border-slate-200 dark:border-slate-700/60 flex items-center gap-3">
-                    <UserCheck className="w-5 h-5 text-teal-600 dark:text-teal-400 shrink-0" />
-                    <div className="text-xs">
-                      <p className="font-semibold text-slate-900 dark:text-white">UX Research & Usability</p>
-                      <p className="text-slate-500 dark:text-slate-400">Interviews, persona mapping & testing</p>
-                    </div>
-                  </div>
-
-                  <div className="p-3 bg-white dark:bg-slate-900/90 rounded-xl border border-slate-200 dark:border-slate-700/60 flex items-center gap-3">
-                    <PenTool className="w-5 h-5 text-indigo-600 dark:text-indigo-400 shrink-0" />
-                    <div className="text-xs">
-                      <p className="font-semibold text-slate-900 dark:text-white">Branding & Motion</p>
-                      <p className="text-slate-500 dark:text-slate-400">Vector systems, typography & micro-interactions</p>
-                    </div>
-                  </div>
-                </div>
-
-                <div className="pt-2 text-[11px] text-slate-500 dark:text-slate-400 text-center flex items-center justify-center gap-1.5">
-                  <Sparkles className="w-3.5 h-3.5 text-blue-600 dark:text-blue-400" /> Verified Pathfinder Design Directory (2026)
-                </div>
-              </div>
-            </div>
+            
 
           </div>
 
@@ -1431,24 +1396,15 @@ export default function DesignCategoryPage() {
             </div>
           </div>
 
+          
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-5">
-            <a href="/explore/web-development" className="p-5 rounded-2xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700/80 hover:border-blue-500 transition group">
-              <span className="text-xs text-blue-600 dark:text-blue-400 font-semibold block">Frontend & Backend</span>
-              <h4 className="font-bold text-slate-900 dark:text-white text-base mt-1 group-hover:text-blue-600 dark:group-hover:text-blue-300 transition">Web Development →</h4>
-              <p className="text-xs text-slate-600 dark:text-slate-400 mt-1">Build responsive UIs, full-stack apps, and translate designs into live code.</p>
-            </a>
-
-            <a href="/explore/artificial-intelligence" className="p-5 rounded-2xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700/80 hover:border-blue-500 transition group">
-              <span className="text-xs text-blue-600 dark:text-blue-400 font-semibold block">Intelligence & Innovation</span>
-              <h4 className="font-bold text-slate-900 dark:text-white text-base mt-1 group-hover:text-blue-600 dark:group-hover:text-blue-300 transition">Artificial Intelligence →</h4>
-              <p className="text-xs text-slate-600 dark:text-slate-400 mt-1">Explore machine learning models, prompt engineering, and AI-assisted UX workflows.</p>
-            </a>
-
-            <a href="/explore/data-science" className="p-5 rounded-2xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700/80 hover:border-blue-500 transition group">
-              <span className="text-xs text-blue-600 dark:text-blue-400 font-semibold block">Analytics & Python</span>
-              <h4 className="font-bold text-slate-900 dark:text-white text-base mt-1 group-hover:text-blue-600 dark:group-hover:text-blue-300 transition">Data Science →</h4>
-              <p className="text-xs text-slate-600 dark:text-slate-400 mt-1">Leverage data analytics to inform data-driven product design decisions.</p>
-            </a>
+            {RELATED_CAREERS.map(career=>(
+              <a  href="/explore/web-development" className="p-5 rounded-2xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700/80 hover:border-blue-500 transition group" key={career.id}>
+                <span className="text-xs text-blue-600 dark:text-blue-400 font-semibold block">{career.title}</span>
+                <h4 className="font-bold text-slate-900 dark:text-white text-base mt-1 group-hover:text-blue-600 dark:group-hover:text-blue-300 transition">{career.name}</h4>
+                <p className="text-xs text-slate-600 dark:text-slate-400 mt-1">{career.desc}</p>
+              </a>
+            ))}
           </div>
         </div>
       </section>

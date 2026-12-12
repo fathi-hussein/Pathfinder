@@ -343,15 +343,12 @@ export default function PathfinderAboutSection() {
           </p>
           
           <div className="pt-2">
-            <button
-              onClick={() => {
-                const el = document.getElementById('how-it-works');
-                if (el) el.scrollIntoView({ behavior: 'smooth' });
-              }}
+            <a href='/explore'
+              
               className="inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-xl bg-white text-blue-700 hover:bg-blue-50 font-bold text-sm shadow-xl transition transform hover:-translate-y-0.5 active:translate-y-0"
             >
               Explore Careers <ArrowRight className="w-4 h-4" />
-            </button>
+            </a>
           </div>
         </div>
       </section>

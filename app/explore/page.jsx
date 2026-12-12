@@ -89,6 +89,7 @@ export default function Page() {
       price: 'Free',
       desc: 'Master HTML5, CSS3, JavaScript, and modern frontend frameworks through hands-on project building.',
       isMainFeatured: true,
+      link:'https://www.freecodecamp.org/learn/full-stack-developer-v9/'
     },
     {
       id: 'res-2',
@@ -99,6 +100,7 @@ export default function Page() {
       price: 'Free',
       desc: 'Learn core security principles and practical application vulnerability defenses.',
       isMainFeatured: false,
+      link:'https://portswigger.net/web-security'
     },
     {
       id: 'res-3',
@@ -109,6 +111,7 @@ export default function Page() {
       price: 'Free Audit',
       desc: 'Understand basic algorithmic models and real-world AI applications.',
       isMainFeatured: false,
+      link:'https://www.coursera.org/learn/machine-learning'
     },
     {
       id: 'res-4',
@@ -119,6 +122,7 @@ export default function Page() {
       price: 'Free',
       desc: 'Build scalable design systems, interactive prototypes, and clean user interfaces.',
       isMainFeatured: false,
+      link:'https://www.figma.com/resources/learn-design/'
     },
   ];
 
@@ -162,41 +166,6 @@ export default function Page() {
               Discover curated courses, tutorials, and structured learning paths to build high-value tech and design skills.
             </p>
           </div>
-
-          {/* Search & Filter Bar */}
-          <div className="pt-2 space-y-4">
-            <div className="relative max-w-2xl">
-              <Search className="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-slate-400 dark:text-slate-500" />
-              <input
-                type="text"
-                value={searchQuery}
-                onChange={(e) => setSearchQuery(e.target.value)}
-                placeholder="Search courses, skills or topics..."
-                className="w-full pl-11 pr-4 py-3.5 bg-slate-50 dark:bg-slate-800 border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white placeholder-slate-400 dark:placeholder-slate-500 text-sm sm:text-base focus:bg-white dark:focus:bg-slate-800 focus:outline-none focus:ring-2 focus:ring-indigo-600 focus:border-indigo-600 transition shadow-sm"
-              />
-            </div>
-
-            {/* Quick Filter Pills */}
-            <div className="flex flex-wrap items-center gap-2 pt-1 text-xs sm:text-sm">
-              <span className="text-slate-500 dark:text-slate-400 font-medium flex items-center gap-1 mr-1">
-                <Filter className="w-3.5 h-3.5" /> Quick Filters:
-              </span>
-              {['All', 'Free Resources', 'Beginner Friendly'].map((filter) => (
-                <button
-                  key={filter}
-                  onClick={() => setActiveFilter(filter)}
-                  className={`px-3 py-1.5 rounded-lg border font-medium transition ${
-                    activeFilter === filter
-                      ? 'bg-slate-900 text-white border-slate-900 dark:bg-indigo-600 dark:border-indigo-600'
-                      : 'bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700/80 hover:bg-slate-50 dark:hover:bg-slate-700/50'
-                  }`}
-                >
-                  {filter}
-                </button>
-              ))}
-            </div>
-          </div>
-
         </div>
       </section>
 
@@ -300,9 +269,9 @@ export default function Page() {
                 </div>
 
                 <div className="w-full lg:w-auto shrink-0 pt-4 lg:pt-0">
-                  <button className="w-full sm:w-auto px-6 py-3 rounded-xl bg-slate-900 dark:bg-indigo-600 hover:bg-slate-800 dark:hover:bg-indigo-500 text-white font-semibold text-sm transition flex items-center justify-center gap-2">
+                  <a href={res.link} className="w-full sm:w-auto px-6 py-3 rounded-xl bg-slate-900 dark:bg-indigo-600 hover:bg-slate-800 dark:hover:bg-indigo-500 text-white font-semibold text-sm transition flex items-center justify-center gap-2">
                     View Resource <ArrowUpRight className="w-4 h-4" />
-                  </button>
+                  </a>
                 </div>
               </div>
             ))}
@@ -334,61 +303,15 @@ export default function Page() {
 
                 <div className="pt-6 mt-4 border-t border-slate-100 dark:border-slate-700/60 flex items-center justify-between text-xs text-slate-500 dark:text-slate-400">
                   <span className="font-medium text-slate-700 dark:text-slate-300">{res.platform}</span>
-                  <button className="font-semibold text-indigo-600 dark:text-indigo-400 hover:text-indigo-700 dark:hover:text-indigo-300 flex items-center gap-1">
+                  <a href={res.link} className="font-semibold text-indigo-600 dark:text-indigo-400 hover:text-indigo-700 dark:hover:text-indigo-300 flex items-center gap-1">
                     View <ArrowUpRight className="w-3.5 h-3.5" />
-                  </button>
+                  </a>
                 </div>
               </div>
             ))}
 
           </div>
-        </section>
-
-        {/* 4. LEARNING GUIDES SECTION */}
-        <section className="space-y-6 pt-4">
-          <div>
-            <h2 className="text-2xl font-bold tracking-tight text-slate-900 dark:text-white">
-              Explore Learning Guides
-            </h2>
-            <p className="text-slate-600 dark:text-slate-400 text-sm sm:text-base mt-1">
-              Articles designed to help you make informed educational and career decisions.
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
-            {guides.map((guide) => (
-              <div
-                key={guide.id}
-                className="group bg-white dark:bg-slate-800 rounded-2xl border border-slate-200/90 dark:border-slate-700/80 p-6 shadow-sm hover:shadow-md transition flex flex-col justify-between"
-              >
-                <div className="space-y-3">
-                  <div className="flex items-center justify-between text-xs">
-                    <span className="font-semibold text-indigo-600 dark:text-indigo-400 bg-indigo-50 dark:bg-indigo-950/60 px-2 py-0.5 rounded">
-                      {guide.category}
-                    </span>
-                    <span className="text-slate-400 dark:text-slate-500 flex items-center gap-1">
-                      <Clock className="w-3.5 h-3.5" /> {guide.readTime}
-                    </span>
-                  </div>
-
-                  <h3 className="font-bold text-slate-900 dark:text-white text-lg group-hover:text-indigo-600 dark:group-hover:text-indigo-400 transition leading-snug">
-                    {guide.title}
-                  </h3>
-
-                  <p className="text-slate-600 dark:text-slate-400 text-xs leading-relaxed">
-                    {guide.desc}
-                  </p>
-                </div>
-
-                <div className="pt-6">
-                  <button className="inline-flex items-center gap-1 text-xs font-semibold text-slate-900 dark:text-slate-200 group-hover:text-indigo-600 dark:group-hover:text-indigo-400 transition">
-                    <BookOpen className="w-3.5 h-3.5 text-slate-400 dark:text-slate-500 group-hover:text-indigo-600 dark:group-hover:text-indigo-400" /> Read Guide
-                  </button>
-                </div>
-              </div>
-            ))}
-          </div>
-        </section>
+        </section>           
 
       </div>
     </div>
