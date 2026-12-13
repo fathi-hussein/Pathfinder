@@ -59,8 +59,9 @@ const DATA_CAREERS = [
       factors: ['Familiarity with Excel and basic math', 'Consistency in practicing SQL queries', 'Portfolio dashboard presentation']
     },
     salary: {
-      kenya: { junior: 'KES 65,000 - 120,000 / mo', mid: 'KES 140,000 - 250,000 / mo', senior: 'KES 300,000+ / mo', source: 'Local Data Salary Index 2026' },
-      international: { junior: '$35,000 - $55,000 / yr', mid: '$70,000 - $110,000 / yr', senior: '$120,000+ / yr', source: 'Global Data Compensation Report 2026' }
+      kenyaLocal: { junior: 'KES 65,000 - 120,000 / mo', mid: 'KES 140,000 - 250,000 / mo', senior: 'KES 300,000+ / mo', source: 'Local Data Salary Index 2026' },
+      remoteFromKenyaUS: { junior: '$15,000 - $24,000 / yr', mid: '$28,000 - $48,000 / yr', senior: '$52,000 - $85,000+ / yr', source: 'Plane, CareerBuddy & Remote4Africa 2026 Remote Benchmarks' },
+      usLocal: { junior: '$35,000 - $55,000 / yr', mid: '$70,000 - $110,000 / yr', senior: '$120,000+ / yr', source: 'Global Data Compensation Report 2026' }
     },
     stack: {
       AnalysisTools: ['Excel', 'Google Sheets'],
@@ -107,8 +108,9 @@ const DATA_CAREERS = [
       factors: ['Strong grounding in statistics and linear algebra', 'Proficiency in Python data stack', 'Hands-on project experience']
     },
     salary: {
-      kenya: { junior: 'KES 90,000 - 160,000 / mo', mid: 'KES 200,000 - 350,000 / mo', senior: 'KES 400,000+ / mo', source: 'Local Data Salary Index 2026' },
-      international: { junior: '$50,000 - $75,000 / yr', mid: '$95,000 - $145,000 / yr', senior: '$150,000+ / yr', source: 'Global Data Compensation Report 2026' }
+      kenyaLocal: { junior: 'KES 90,000 - 160,000 / mo', mid: 'KES 200,000 - 350,000 / mo', senior: 'KES 400,000+ / mo', source: 'Local Data Salary Index 2026' },
+      remoteFromKenyaUS: { junior: '$18,000 - $30,000 / yr', mid: '$30,000 - $54,000 / yr', senior: '$60,000 - $95,000+ / yr', source: 'CareerBuddy 2026 Kenya Data & Remote4Africa 2026' },
+      usLocal: { junior: '$50,000 - $75,000 / yr', mid: '$95,000 - $145,000 / yr', senior: '$150,000+ / yr', source: 'Global Data Compensation Report 2026' }
     },
     stack: {
       Programming: ['Python', 'R', 'SQL'],
@@ -155,8 +157,9 @@ const DATA_CAREERS = [
       factors: ['Proficiency in Python and advanced SQL', 'Understanding of cloud data warehouses (Snowflake/BigQuery)', 'Containerization basics']
     },
     salary: {
-      kenya: { junior: 'KES 100,000 - 170,000 / mo', mid: 'KES 220,000 - 380,000 / mo', senior: 'KES 420,000+ / mo', source: 'Local Data Salary Index 2026' },
-      international: { junior: '$55,000 - $80,000 / yr', mid: '$110,000 - $160,000 / yr', senior: '$175,000+ / yr', source: 'Global Data Engineering Report 2026' }
+      kenyaLocal: { junior: 'KES 100,000 - 170,000 / mo', mid: 'KES 220,000 - 380,000 / mo', senior: 'KES 420,000+ / mo', source: 'Local Data Salary Index 2026' },
+      remoteFromKenyaUS: { junior: '$22,000 - $34,000 / yr', mid: '$45,000 - $70,000 / yr', senior: '$80,000 - $125,000+ / yr', source: 'Remote4Africa & CareerBuddy 2026 Remote Benchmarks' },
+      usLocal: { junior: '$55,000 - $80,000 / yr', mid: '$110,000 - $160,000 / yr', senior: '$175,000+ / yr', source: 'Global Data Engineering Report 2026' }
     },
     stack: {
       Orchestration: ['Apache Airflow', 'Prefect', 'Dagster'],
@@ -203,8 +206,9 @@ const DATA_CAREERS = [
       factors: ['Business acumen and domain knowledge', 'Proficiency in Power BI or Tableau', 'SQL querying skills']
     },
     salary: {
-      kenya: { junior: 'KES 60,000 - 110,000 / mo', mid: 'KES 130,000 - 240,000 / mo', senior: 'KES 280,000+ / mo', source: 'Local Data Salary Index 2026' },
-      international: { junior: '$40,000 - $60,000 / yr', mid: '$75,000 - $115,000 / yr', senior: '$130,000+ / yr', source: 'Global BI Compensation Index 2026' }
+      kenyaLocal: { junior: 'KES 60,000 - 110,000 / mo', mid: 'KES 130,000 - 240,000 / mo', senior: 'KES 280,000+ / mo', source: 'Local Data Salary Index 2026' },
+      remoteFromKenyaUS: { junior: '$15,000 - $24,000 / yr', mid: '$28,000 - $46,000 / yr', senior: '$52,000 - $82,000+ / yr', source: 'Plane, CareerBuddy & Remote4Africa 2026 Remote Benchmarks' },
+      usLocal: { junior: '$40,000 - $60,000 / yr', mid: '$75,000 - $115,000 / yr', senior: '$130,000+ / yr', source: 'Global BI Compensation Index 2026' }
     },
     stack: {
       BIPlatforms: ['Power BI', 'Tableau', 'Looker'],
@@ -251,8 +255,9 @@ const DATA_CAREERS = [
       factors: ['Strong software engineering foundations in Python', 'Understanding of calculus and linear algebra', 'Cloud and containerization knowledge']
     },
     salary: {
-      kenya: { junior: 'KES 90,000 - 160,000 / mo', mid: 'KES 200,000 - 350,000 / mo', senior: 'KES 400,000+ / mo', source: 'Local Data Salary Index 2026' },
-      international: { junior: '$45,000 - $75,000 / yr', mid: '$90,000 - $140,000 / yr', senior: '$150,000+ / yr', source: 'Global AI Compensation Report 2026' }
+      kenyaLocal: { junior: 'KES 90,000 - 160,000 / mo', mid: 'KES 200,000 - 350,000 / mo', senior: 'KES 400,000+ / mo', source: 'Local Data Salary Index 2026' },
+      remoteFromKenyaUS: { junior: '$18,000 - $30,000 / yr', mid: '$36,000 - $60,000 / yr', senior: '$70,000 - $115,000+ / yr', source: 'CareerBuddy & Remote4Africa 2026 Remote Benchmarks' },
+      usLocal: { junior: '$45,000 - $75,000 / yr', mid: '$90,000 - $140,000 / yr', senior: '$150,000+ / yr', source: 'Global AI Compensation Report 2026' }
     },
     stack: {
       Frameworks: ['PyTorch', 'TensorFlow', 'Scikit-learn'],
@@ -299,8 +304,9 @@ const DATA_CAREERS = [
       factors: ['Advanced SQL proficiency', 'Understanding of dimensional data modeling (Kimball methodology)', 'Git version control']
     },
     salary: {
-      kenya: { junior: 'KES 80,000 - 140,000 / mo', mid: 'KES 180,000 - 300,000 / mo', senior: 'KES 350,000+ / mo', source: 'Local Data Salary Index 2026' },
-      international: { junior: '$50,000 - $75,000 / yr', mid: '$95,000 - $140,000 / yr', senior: '$160,000+ / yr', source: 'Global Analytics Engineering Index 2026' }
+      kenyaLocal: { junior: 'KES 80,000 - 140,000 / mo', mid: 'KES 180,000 - 300,000 / mo', senior: 'KES 350,000+ / mo', source: 'Local Data Salary Index 2026' },
+      remoteFromKenyaUS: { junior: '$20,000 - $32,000 / yr', mid: '$40,000 - $65,000 / yr', senior: '$72,000 - $115,000+ / yr', source: 'Remote4Africa & CareerBuddy 2026 Remote Benchmarks' },
+      usLocal: { junior: '$50,000 - $75,000 / yr', mid: '$95,000 - $140,000 / yr', senior: '$160,000+ / yr', source: 'Global Analytics Engineering Index 2026' }
     },
     stack: {
       Transformation: ['dbt Core', 'dbt Cloud', 'SQL'],
@@ -347,8 +353,9 @@ const DATA_CAREERS = [
       factors: ['Advanced degree in quantitative field', 'Mastery of stochastic calculus and probability', 'Strong coding skills in C++ or Python']
     },
     salary: {
-      kenya: { junior: 'KES 120,000 - 200,000 / mo', mid: 'KES 250,000 - 450,000 / mo', senior: 'KES 550,000+ / mo', source: 'Financial Sector Salary Survey 2026' },
-      international: { junior: '$80,000 - $130,000 / yr', mid: '$150,000 - $250,000 / yr', senior: '$300,000+ / yr', source: 'Global Quantitative Finance Index 2026' }
+      kenyaLocal: { junior: 'KES 120,000 - 200,000 / mo', mid: 'KES 250,000 - 450,000 / mo', senior: 'KES 550,000+ / mo', source: 'Financial Sector Salary Survey 2026' },
+      remoteFromKenyaUS: { junior: 'Data unavailable', mid: '$55,000 - $90,000 / yr', senior: '$95,000 - $160,000+ / yr', source: 'Remote4Africa & Global Remote Quant Benchmarks 2026' },
+      usLocal: { junior: '$80,000 - $130,000 / yr', mid: '$150,000 - $250,000 / yr', senior: '$300,000+ / yr', source: 'Global Quantitative Finance Index 2026' }
     },
     stack: {
       Languages: ['C++', 'Python', 'R', 'MATLAB'],
@@ -395,8 +402,9 @@ const DATA_CAREERS = [
       factors: ['Understanding of relational database architecture', 'Linux command-line familiarity', 'Security best practices']
     },
     salary: {
-      kenya: { junior: 'KES 75,000 - 130,000 / mo', mid: 'KES 160,000 - 280,000 / mo', senior: 'KES 340,000+ / mo', source: 'Local IT Infrastructure Salary Survey 2026' },
-      international: { junior: '$45,000 - $70,000 / yr', mid: '$85,000 - $130,000 / yr', senior: '$140,000+ / yr', source: 'Global DBA Compensation Index 2026' }
+      kenyaLocal: { junior: 'KES 75,000 - 130,000 / mo', mid: 'KES 160,000 - 280,000 / mo', senior: 'KES 340,000+ / mo', source: 'Local IT Infrastructure Salary Survey 2026' },
+      remoteFromKenyaUS: { junior: '$18,000 - $28,000 / yr', mid: '$35,000 - $58,000 / yr', senior: '$65,000 - $105,000+ / yr', source: 'Remote4Africa & CareerBuddy 2026 Remote Benchmarks' },
+      usLocal: { junior: '$45,000 - $70,000 / yr', mid: '$85,000 - $130,000 / yr', senior: '$140,000+ / yr', source: 'Global DBA Compensation Index 2026' }
     },
     stack: {
       Databases: ['PostgreSQL', 'MySQL', 'Microsoft SQL Server', 'Oracle DB'],
@@ -443,8 +451,9 @@ const DATA_CAREERS = [
       factors: ['Strong writing and analytical synthesis', 'Basic survey design and statistics', 'Familiarity with SPSS, R, or Excel']
     },
     salary: {
-      kenya: { junior: 'KES 60,000 - 100,000 / mo', mid: 'KES 120,000 - 220,000 / mo', senior: 'KES 270,000+ / mo', source: 'Research Agency Salary Index 2026' },
-      international: { junior: '$35,000 - $55,000 / yr', mid: '$70,000 - $105,000 / yr', senior: '$120,000+ / yr', source: 'Global Market Research Index 2026' }
+      kenyaLocal: { junior: 'KES 60,000 - 100,000 / mo', mid: 'KES 120,000 - 220,000 / mo', senior: 'KES 270,000+ / mo', source: 'Research Agency Salary Index 2026' },
+      remoteFromKenyaUS: { junior: '$15,000 - $24,000 / yr', mid: '$26,000 - $44,000 / yr', senior: '$48,000 - $78,000+ / yr', source: 'CareerBuddy & Remote4Africa 2026 Remote Benchmarks' },
+      usLocal: { junior: '$35,000 - $55,000 / yr', mid: '$70,000 - $105,000 / yr', senior: '$120,000+ / yr', source: 'Global Market Research Index 2026' }
     },
     stack: {
       StatisticalTools: ['SPSS', 'R', 'Stata', 'Excel'],
@@ -463,7 +472,6 @@ const DATA_CAREERS = [
     ]
   }
 ];
-
 // ==========================================
 // OPPORTUNITIES DATASET
 // ==========================================
@@ -918,68 +926,74 @@ export default function DataSciencePage() {
           </div>
 
           {/* D. Salary Expectations */}
-          <div className="space-y-4 pt-2">
-            <div>
-              <h4 className="text-lg font-bold text-slate-900 dark:text-white">Salary Expectations</h4>
-              <p className="text-xs text-slate-500 dark:text-slate-400">
-                Verified salary benchmarks based on local hiring data and international remote compensation indexes.
-              </p>
+{(() => {
+  const salaryCards = [
+    {
+      title: 'Kenya Local',
+      icon: <MapPin className="w-4 h-4 text-rose-500" />,
+      data: currentCareer.salary.kenyaLocal
+    },
+    {
+      title: 'Remote from Kenya (US)',
+      icon: <Globe className="w-4 h-4 text-teal-500" />,
+      data: currentCareer.salary.remoteFromKenyaUS
+    },
+    {
+      title: 'US Local',
+      icon: <Globe className="w-4 h-4 text-emerald-500" />,
+      data: currentCareer.salary.usLocal
+    }
+  ];
+
+  const getTiers = (data) => [
+    { label: 'Junior (0-2 yrs):', value: data.junior, color: 'text-slate-900 dark:text-white', hasBorder: false },
+    { label: 'Mid-Level (2-5 yrs):', value: data.mid, color: 'text-emerald-600 dark:text-emerald-400', hasBorder: true },
+    { label: 'Senior (5+ yrs):', value: data.senior, color: 'text-teal-600 dark:text-teal-400', hasBorder: true }
+  ];
+
+  return (
+    <div className="space-y-4 pt-2">
+      <div>
+        <h4 className="text-lg font-bold text-slate-900 dark:text-white">Salary Expectations</h4>
+        <p className="text-xs text-slate-500 dark:text-slate-400">
+          Verified salary benchmarks based on local hiring data and international remote compensation indexes.
+        </p>
+      </div>
+
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+        {salaryCards.map(({ title, icon, data }) => (
+          <div
+            key={title}
+            className="bg-white dark:bg-slate-900/50 border border-slate-200 dark:border-slate-700/80 p-5 rounded-2xl space-y-4 shadow-2xs"
+          >
+            <div className="flex items-center justify-between pb-3 border-b border-slate-100 dark:border-slate-800">
+              <span className="font-bold text-slate-900 dark:text-white text-sm flex items-center gap-1.5">
+                {icon} {title}
+              </span>
+              <span className="text-[10px] text-slate-400 font-mono">Verified 2026</span>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-              <div className="bg-white dark:bg-slate-900/50 border border-slate-200 dark:border-slate-700/80 p-5 rounded-2xl space-y-4 shadow-2xs">
-                <div className="flex items-center justify-between pb-3 border-b border-slate-100 dark:border-slate-800">
-                  <span className="font-bold text-slate-900 dark:text-white text-sm flex items-center gap-1.5">
-                    <MapPin className="w-4 h-4 text-rose-500" /> Kenya Market
-                  </span>
-                  <span className="text-[10px] text-slate-400 font-mono">Verified 2026</span>
+            <div className="space-y-2.5 text-xs">
+              {getTiers(data).map(({ label, value, color, hasBorder }) => (
+                <div
+                  key={label}
+                  className={`flex justify-between items-center py-1 ${hasBorder ? 'border-t border-slate-100 dark:border-slate-800' : ''}`}
+                >
+                  <span className="text-slate-500 dark:text-slate-400">{label}</span>
+                  <span className={`font-bold ${color}`}>{value}</span>
                 </div>
-                <div className="space-y-2.5 text-xs">
-                  <div className="flex justify-between items-center py-1">
-                    <span className="text-slate-500 dark:text-slate-400">Junior (0-2 yrs):</span>
-                    <span className="font-bold text-slate-900 dark:text-white">{currentCareer.salary.kenya.junior}</span>
-                  </div>
-                  <div className="flex justify-between items-center py-1 border-t border-slate-100 dark:border-slate-800">
-                    <span className="text-slate-500 dark:text-slate-400">Mid-Level (2-5 yrs):</span>
-                    <span className="font-bold text-emerald-600 dark:text-emerald-400">{currentCareer.salary.kenya.mid}</span>
-                  </div>
-                  <div className="flex justify-between items-center py-1 border-t border-slate-100 dark:border-slate-800">
-                    <span className="text-slate-500 dark:text-slate-400">Senior (5+ yrs):</span>
-                    <span className="font-bold text-teal-600 dark:text-teal-400">{currentCareer.salary.kenya.senior}</span>
-                  </div>
-                </div>
-                <p className="text-[10px] text-slate-400 pt-2 border-t border-slate-100 dark:border-slate-800 italic">
-                  Source: {currentCareer.salary.kenya.source}
-                </p>
-              </div>
-
-              <div className="bg-white dark:bg-slate-900/50 border border-slate-200 dark:border-slate-700/80 p-5 rounded-2xl space-y-4 shadow-2xs">
-                <div className="flex items-center justify-between pb-3 border-b border-slate-100 dark:border-slate-800">
-                  <span className="font-bold text-slate-900 dark:text-white text-sm flex items-center gap-1.5">
-                    <Globe className="w-4 h-4 text-emerald-500" /> International / Remote
-                  </span>
-                  <span className="text-[10px] text-slate-400 font-mono">Verified 2026</span>
-                </div>
-                <div className="space-y-2.5 text-xs">
-                  <div className="flex justify-between items-center py-1">
-                    <span className="text-slate-500 dark:text-slate-400">Junior (0-2 yrs):</span>
-                    <span className="font-bold text-slate-900 dark:text-white">{currentCareer.salary.international.junior}</span>
-                  </div>
-                  <div className="flex justify-between items-center py-1 border-t border-slate-100 dark:border-slate-800">
-                    <span className="text-slate-500 dark:text-slate-400">Mid-Level (2-5 yrs):</span>
-                    <span className="font-bold text-emerald-600 dark:text-emerald-400">{currentCareer.salary.international.mid}</span>
-                  </div>
-                  <div className="flex justify-between items-center py-1 border-t border-slate-100 dark:border-slate-800">
-                    <span className="text-slate-500 dark:text-slate-400">Senior (5+ yrs):</span>
-                    <span className="font-bold text-teal-600 dark:text-teal-400">{currentCareer.salary.international.senior}</span>
-                  </div>
-                </div>
-                <p className="text-[10px] text-slate-400 pt-2 border-t border-slate-100 dark:border-slate-800 italic">
-                  Source: {currentCareer.salary.international.source}
-                </p>
-              </div>
+              ))}
             </div>
+
+            <p className="text-[10px] text-slate-400 pt-2 border-t border-slate-100 dark:border-slate-800 italic">
+              Source: {data.source}
+            </p>
           </div>
+        ))}
+      </div>
+    </div>
+  );
+})()}
 
           {/* E. Technology Stack */}
           <div className="space-y-3 pt-2">

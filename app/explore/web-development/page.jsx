@@ -64,13 +64,19 @@ const CAREER_PATHS = [
       factors: ['Daily study consistency (20+ hrs/wk)', 'Focus on JavaScript fundamentals over copying tutorial code', 'Building 2-3 unique full-stack/API projects']
     },
     salary: {
-      kenya: {
+      kenyaLocal: {
         junior: 'KES 50,000 – 90,000 / mo',
         mid: 'KES 120,000 – 220,000 / mo',
         senior: 'KES 250,000 – 450,000+ / mo',
         source: 'PayScale Kenya & Local Hiring Surveys (Verified 2026)'
       },
-      international: {
+      remoteFromKenyaUS: {
+        junior: '$15,000 – $26,000 / yr',
+        mid: '$32,000 – $55,000 / yr',
+        senior: '$65,000 – $105,000+ / yr',
+        source: 'Remote4Africa & CareerBuddy 2026 Remote Benchmarks'
+      },
+      usLocal: {
         junior: '$45,000 – $65,000 / yr',
         mid: '$75,000 – $110,000 / yr',
         senior: '$120,000 – $160,000+ / yr',
@@ -124,13 +130,19 @@ const CAREER_PATHS = [
       factors: ['Understanding database design & SQL queries', 'Building authentic authentication & RBAC mechanisms', 'Understanding server hosting & deployment environments']
     },
     salary: {
-      kenya: {
+      kenyaLocal: {
         junior: 'KES 60,000 – 100,000 / mo',
         mid: 'KES 140,000 – 250,000 / mo',
         senior: 'KES 280,000 – 500,000+ / mo',
         source: 'PayScale Kenya & Local Engineering Reports (2026)'
       },
-      international: {
+      remoteFromKenyaUS: {
+        junior: '$18,000 – $30,000 / yr',
+        mid: '$38,000 – $62,000 / yr',
+        senior: '$72,000 – $115,000+ / yr',
+        source: 'Remote4Africa & CareerBuddy 2026 Remote Benchmarks'
+      },
+      usLocal: {
         junior: '$50,000 – $70,000 / yr',
         mid: '$85,000 – $120,000 / yr',
         senior: '$130,000 – $175,000+ / yr',
@@ -183,13 +195,19 @@ const CAREER_PATHS = [
       factors: ['Balancing frontend polish with robust server security', 'Understanding state hydrations and server-side rendering', 'Mastering database ORMs (Prisma/Drizzle)']
     },
     salary: {
-      kenya: {
+      kenyaLocal: {
         junior: 'KES 65,000 – 110,000 / mo',
         mid: 'KES 150,000 – 280,000 / mo',
         senior: 'KES 300,000 – 550,000+ / mo',
         source: 'Kenya Tech Talent Survey (Verified 2026)'
       },
-      international: {
+      remoteFromKenyaUS: {
+        junior: '$20,000 – $32,000 / yr',
+        mid: '$42,000 – $68,000 / yr',
+        senior: '$78,000 – $125,000+ / yr',
+        source: 'Remote4Africa & CareerBuddy 2026 Remote Benchmarks'
+      },
+      usLocal: {
         junior: '$55,000 – $75,000 / yr',
         mid: '$90,000 – $130,000 / yr',
         senior: '$140,000 – $185,000+ / yr',
@@ -242,13 +260,19 @@ const CAREER_PATHS = [
       factors: ['Solid understanding of pure ES6+ JavaScript concepts', 'Understanding state management pattern (Context/Zustand)', 'Next.js App Router experience']
     },
     salary: {
-      kenya: {
+      kenyaLocal: {
         junior: 'KES 55,000 – 95,000 / mo',
         mid: 'KES 130,000 – 230,000 / mo',
         senior: 'KES 260,000 – 480,000+ / mo',
         source: 'PayScale & Tech Compensation Kenya (2026)'
       },
-      international: {
+      remoteFromKenyaUS: {
+        junior: '$18,000 – $28,000 / yr',
+        mid: '$36,000 – $58,000 / yr',
+        senior: '$68,000 – $110,000+ / yr',
+        source: 'Remote4Africa & CareerBuddy 2026 Remote Benchmarks'
+      },
+      usLocal: {
         junior: '$50,000 – $70,000 / yr',
         mid: '$80,000 – $115,000 / yr',
         senior: '$125,000 – $170,000+ / yr',
@@ -299,13 +323,19 @@ const CAREER_PATHS = [
       factors: ['Learning custom PHP theme development over basic page builders', 'Understanding local payment integration plugins', 'Site optimization & security basics']
     },
     salary: {
-      kenya: {
+      kenyaLocal: {
         junior: 'KES 35,000 – 65,000 / mo',
         mid: 'KES 80,000 – 140,000 / mo',
         senior: 'KES 160,000 – 280,000+ / mo',
         source: 'Kenya Digital Agency Benchmark (2026)'
       },
-      international: {
+      remoteFromKenyaUS: {
+        junior: '$12,000 – $22,000 / yr',
+        mid: '$25,000 – $42,000 / yr',
+        senior: '$45,000 – $75,000+ / yr',
+        source: 'Remote4Africa & CareerBuddy 2026 Remote Benchmarks'
+      },
+      usLocal: {
         junior: '$35,000 – $50,000 / yr',
         mid: '$55,000 – $80,000 / yr',
         senior: '$85,000 – $115,000+ / yr',
@@ -357,13 +387,19 @@ const CAREER_PATHS = [
       factors: ['Mastering React / JS fundamentals prior to React Native', 'Understanding mobile navigation & offline data storage', 'Learning App Store and Play Store publishing procedures']
     },
     salary: {
-      kenya: {
+      kenyaLocal: {
         junior: 'KES 60,000 – 105,000 / mo',
         mid: 'KES 140,000 – 260,000 / mo',
         senior: 'KES 280,000 – 520,000+ / mo',
         source: 'PayScale Kenya & Mobile Dev Benchmark (2026)'
       },
-      international: {
+      remoteFromKenyaUS: {
+        junior: '$18,000 – $30,000 / yr',
+        mid: '$40,000 – $65,000 / yr',
+        senior: '$75,000 – $120,000+ / yr',
+        source: 'Remote4Africa & CareerBuddy 2026 Remote Benchmarks'
+      },
+      usLocal: {
         junior: '$50,000 – $72,000 / yr',
         mid: '$85,000 – $125,000 / yr',
         senior: '$135,000 – $180,000+ / yr',
@@ -894,77 +930,75 @@ export default function WebDevelopmentCategoryPage() {
 
           </div>
 
-          {/* D. Verified Salary Expectations (Kenya vs International) */}
-          <div className="space-y-4 pt-2">
-            <div>
-              <h4 className="text-lg font-bold text-slate-900 dark:text-white">Salary Expectations</h4>
-              <p className="text-xs text-slate-500 dark:text-slate-400">
-                Verified salary benchmarks based on local hiring data and international remote compensation indexes.
-              </p>
+         {/* D. Verified Salary Expectations (Kenya Local, Remote US, US Local) */}
+{(() => {
+  const salaryCards = [
+    {
+      title: 'Kenya Local (Monthly KES)',
+      icon: <MapPin className="w-4 h-4 text-rose-500" />,
+      data: currentCareer.salary.kenyaLocal
+    },
+    {
+      title: 'Remote from Kenya (US)',
+      icon: <Globe className="w-4 h-4 text-indigo-500" />,
+      data: currentCareer.salary.remoteFromKenyaUS
+    },
+    {
+      title: 'US Local (Annual USD)',
+      icon: <Globe className="w-4 h-4 text-blue-500" />,
+      data: currentCareer.salary.usLocal
+    }
+  ];
+
+  const getTiers = (data) => [
+    { label: 'Junior (0-2 yrs):', value: data.junior, color: 'text-slate-900 dark:text-white', hasBorder: false },
+    { label: 'Mid-Level (2-5 yrs):', value: data.mid, color: 'text-indigo-600 dark:text-indigo-400', hasBorder: true },
+    { label: 'Senior (5+ yrs):', value: data.senior, color: 'text-emerald-600 dark:text-emerald-400', hasBorder: true }
+  ];
+
+  return (
+    <div className="space-y-4 pt-2">
+      <div>
+        <h4 className="text-lg font-bold text-slate-900 dark:text-white">Salary Expectations</h4>
+        <p className="text-xs text-slate-500 dark:text-slate-400">
+          Verified salary benchmarks based on local hiring data and international remote compensation indexes.
+        </p>
+      </div>
+
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+        {salaryCards.map(({ title, icon, data }) => (
+          <div
+            key={title}
+            className="bg-white dark:bg-slate-900/50 border border-slate-200 dark:border-slate-700/80 p-5 rounded-2xl space-y-4 shadow-2xs"
+          >
+            <div className="flex items-center justify-between pb-3 border-b border-slate-100 dark:border-slate-800">
+              <span className="font-bold text-slate-900 dark:text-white text-sm flex items-center gap-1.5">
+                {icon} {title}
+              </span>
+              <span className="text-[10px] text-slate-400 font-mono">Verified 2026</span>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-              
-              {/* Kenya Salary Card */}
-              <div className="bg-white dark:bg-slate-900/50 border border-slate-200 dark:border-slate-700/80 p-5 rounded-2xl space-y-4 shadow-2xs">
-                <div className="flex items-center justify-between pb-3 border-b border-slate-100 dark:border-slate-800">
-                  <span className="font-bold text-slate-900 dark:text-white text-sm flex items-center gap-1.5">
-                    <MapPin className="w-4 h-4 text-rose-500" /> Kenya Market (Monthly KES)
-                  </span>
-                  <span className="text-[10px] text-slate-400 font-mono">Verified 2026</span>
+            <div className="space-y-2.5 text-xs">
+              {getTiers(data).map(({ label, value, color, hasBorder }) => (
+                <div
+                  key={label}
+                  className={`flex justify-between items-center py-1 ${hasBorder ? 'border-t border-slate-100 dark:border-slate-800' : ''}`}
+                >
+                  <span className="text-slate-500 dark:text-slate-400">{label}</span>
+                  <span className={`font-bold ${color}`}>{value}</span>
                 </div>
-
-                <div className="space-y-2.5 text-xs">
-                  <div className="flex justify-between items-center py-1">
-                    <span className="text-slate-500 dark:text-slate-400">Junior (0-2 yrs):</span>
-                    <span className="font-bold text-slate-900 dark:text-white">{currentCareer.salary.kenya.junior}</span>
-                  </div>
-                  <div className="flex justify-between items-center py-1 border-t border-slate-100 dark:border-slate-800">
-                    <span className="text-slate-500 dark:text-slate-400">Mid-Level (2-5 yrs):</span>
-                    <span className="font-bold text-indigo-600 dark:text-indigo-400">{currentCareer.salary.kenya.mid}</span>
-                  </div>
-                  <div className="flex justify-between items-center py-1 border-t border-slate-100 dark:border-slate-800">
-                    <span className="text-slate-500 dark:text-slate-400">Senior (5+ yrs):</span>
-                    <span className="font-bold text-emerald-600 dark:text-emerald-400">{currentCareer.salary.kenya.senior}</span>
-                  </div>
-                </div>
-
-                <p className="text-[10px] text-slate-400 pt-2 border-t border-slate-100 dark:border-slate-800 italic">
-                  Source: {currentCareer.salary.kenya.source}
-                </p>
-              </div>
-
-              {/* International Salary Card */}
-              <div className="bg-white dark:bg-slate-900/50 border border-slate-200 dark:border-slate-700/80 p-5 rounded-2xl space-y-4 shadow-2xs">
-                <div className="flex items-center justify-between pb-3 border-b border-slate-100 dark:border-slate-800">
-                  <span className="font-bold text-slate-900 dark:text-white text-sm flex items-center gap-1.5">
-                    <Globe className="w-4 h-4 text-blue-500" /> International / Remote (Annual USD)
-                  </span>
-                  <span className="text-[10px] text-slate-400 font-mono">Verified 2026</span>
-                </div>
-
-                <div className="space-y-2.5 text-xs">
-                  <div className="flex justify-between items-center py-1">
-                    <span className="text-slate-500 dark:text-slate-400">Junior (0-2 yrs):</span>
-                    <span className="font-bold text-slate-900 dark:text-white">{currentCareer.salary.international.junior}</span>
-                  </div>
-                  <div className="flex justify-between items-center py-1 border-t border-slate-100 dark:border-slate-800">
-                    <span className="text-slate-500 dark:text-slate-400">Mid-Level (2-5 yrs):</span>
-                    <span className="font-bold text-indigo-600 dark:text-indigo-400">{currentCareer.salary.international.mid}</span>
-                  </div>
-                  <div className="flex justify-between items-center py-1 border-t border-slate-100 dark:border-slate-800">
-                    <span className="text-slate-500 dark:text-slate-400">Senior (5+ yrs):</span>
-                    <span className="font-bold text-emerald-600 dark:text-emerald-400">{currentCareer.salary.international.senior}</span>
-                  </div>
-                </div>
-
-                <p className="text-[10px] text-slate-400 pt-2 border-t border-slate-100 dark:border-slate-800 italic">
-                  Source: {currentCareer.salary.international.source}
-                </p>
-              </div>
-
+              ))}
             </div>
+
+            <p className="text-[10px] text-slate-400 pt-2 border-t border-slate-100 dark:border-slate-800 italic">
+              Source: {data.source}
+            </p>
           </div>
+        ))}
+      </div>
+    </div>
+  );
+})()}
 
           {/* E. Technology Stack Tags */}
           <div className="space-y-3 pt-2">

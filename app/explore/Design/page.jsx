@@ -63,8 +63,9 @@ const DESIGN_CAREERS = [
       factors: ['Eye for visual balance and typography', 'Familiarity with component-based design in Figma', 'Quality of 3-4 capstone portfolio projects']
     },
     salary: {
-      kenya: { junior: 'KES 60,000 - 110,000 / mo', mid: 'KES 130,000 - 240,000 / mo', senior: 'KES 280,000+ / mo', source: 'Local Design Salary Survey 2026' },
-      international: { junior: '$35,000 - $55,000 / yr', mid: '$70,000 - $110,000 / yr', senior: '$125,000+ / yr', source: 'Global UI/UX Compensation Index 2026' }
+      kenyaLocal: { junior: 'KES 60,000 - 110,000 / mo', mid: 'KES 130,000 - 240,000 / mo', senior: 'KES 280,000+ / mo', source: 'Local Design Salary Survey 2026' },
+      remoteFromKenyaUS: { junior: '$15,000 - $24,000 / yr', mid: '$28,000 - $48,000 / yr', senior: '$55,000 - $90,000+ / yr', source: 'Remote4Africa & CareerBuddy 2026 Remote Benchmarks' },
+      usLocal: { junior: '$35,000 - $55,000 / yr', mid: '$70,000 - $110,000 / yr', senior: '$125,000+ / yr', source: 'Global UI/UX Compensation Index 2026' }
     },
     stack: {
       Tools: ['Figma', 'Adobe XD', 'Sketch'],
@@ -111,8 +112,9 @@ const DESIGN_CAREERS = [
       factors: ['Understanding of human-centered design principles', 'Ability to conduct and synthesize user interviews', 'Case study storytelling']
     },
     salary: {
-      kenya: { junior: 'KES 70,000 - 120,000 / mo', mid: 'KES 150,000 - 260,000 / mo', senior: 'KES 300,000+ / mo', source: 'Local Design Salary Survey 2026' },
-      international: { junior: '$40,000 - $65,000 / yr', mid: '$80,000 - $125,000 / yr', senior: '$140,000+ / yr', source: 'Global UX Compensation Index 2026' }
+      kenyaLocal: { junior: 'KES 70,000 - 120,000 / mo', mid: 'KES 150,000 - 260,000 / mo', senior: 'KES 300,000+ / mo', source: 'Local Design Salary Survey 2026' },
+      remoteFromKenyaUS: { junior: '$16,000 - $26,000 / yr', mid: '$32,000 - $54,000 / yr', senior: '$62,000 - $98,000+ / yr', source: 'Remote4Africa & CareerBuddy 2026 Remote Benchmarks' },
+      usLocal: { junior: '$40,000 - $65,000 / yr', mid: '$80,000 - $125,000 / yr', senior: '$140,000+ / yr', source: 'Global UX Compensation Index 2026' }
     },
     stack: {
       Research: ['User Interviews', 'Surveys', 'Card Sorting', 'Tree Testing'],
@@ -159,8 +161,9 @@ const DESIGN_CAREERS = [
       factors: ['Broad multidisciplinary skill set', 'Understanding of business KPIs and product metrics', 'Stakeholder communication']
     },
     salary: {
-      kenya: { junior: 'KES 90,000 - 150,000 / mo', mid: 'KES 200,000 - 350,000 / mo', senior: 'KES 400,000+ / mo', source: 'Local Tech Salary Survey 2026' },
-      international: { junior: '$55,000 - $85,000 / yr', mid: '$110,000 - $160,000 / yr', senior: '$180,000+ / yr', source: 'Global Product Design Index 2026' }
+      kenyaLocal: { junior: 'KES 90,000 - 150,000 / mo', mid: 'KES 200,000 - 350,000 / mo', senior: 'KES 400,000+ / mo', source: 'Local Tech Salary Survey 2026' },
+      remoteFromKenyaUS: { junior: '$20,000 - $34,000 / yr', mid: '$42,000 - $68,000 / yr', senior: '$78,000 - $125,000+ / yr', source: 'Remote4Africa & CareerBuddy 2026 Remote Benchmarks' },
+      usLocal: { junior: '$55,000 - $85,000 / yr', mid: '$110,000 - $160,000 / yr', senior: '$180,000+ / yr', source: 'Global Product Design Index 2026' }
     },
     stack: {
       Strategy: ['Product Roadmapping', 'KPI Tracking', 'Competitive Analysis'],
@@ -207,8 +210,9 @@ const DESIGN_CAREERS = [
       factors: ['Background in social sciences, statistics, or psychology', 'Proficiency in research synthesis tools', 'Clear written reporting']
     },
     salary: {
-      kenya: { junior: 'KES 80,000 - 130,000 / mo', mid: 'KES 170,000 - 280,000 / mo', senior: 'KES 350,000+ / mo', source: 'Research & Insights Salary Index 2026' },
-      international: { junior: '$50,000 - $75,000 / yr', mid: '$100,000 - $145,000 / yr', senior: '$165,000+ / yr', source: 'Global UX Research Compensation 2026' }
+      kenyaLocal: { junior: 'KES 80,000 - 130,000 / mo', mid: 'KES 170,000 - 280,000 / mo', senior: 'KES 350,000+ / mo', source: 'Research & Insights Salary Index 2026' },
+      remoteFromKenyaUS: { junior: '$18,000 - $30,000 / yr', mid: '$36,000 - $58,000 / yr', senior: '$68,000 - $110,000+ / yr', source: 'Remote4Africa & CareerBuddy 2026 Remote Benchmarks' },
+      usLocal: { junior: '$50,000 - $75,000 / yr', mid: '$100,000 - $145,000 / yr', senior: '$165,000+ / yr', source: 'Global UX Research Compensation 2026' }
     },
     stack: {
       Methods: ['Moderated Interviews', 'Unmoderated Testing', 'Diary Studies'],
@@ -255,8 +259,9 @@ const DESIGN_CAREERS = [
       factors: ['Mastery of Adobe Illustrator and Photoshop', 'Understanding of color theory and grid systems', 'Creative portfolio quality']
     },
     salary: {
-      kenya: { junior: 'KES 40,000 - 80,000 / mo', mid: 'KES 90,000 - 160,000 / mo', senior: 'KES 200,000+ / mo', source: 'Creative Industry Salary Index 2026' },
-      international: { junior: '$30,000 - $48,000 / yr', mid: '$60,000 - $90,000 / yr', senior: '$110,000+ / yr', source: 'Global Graphic Design Compensation 2026' }
+      kenyaLocal: { junior: 'KES 40,000 - 80,000 / mo', mid: 'KES 90,000 - 160,000 / mo', senior: 'KES 200,000+ / mo', source: 'Creative Industry Salary Index 2026' },
+      remoteFromKenyaUS: { junior: '$12,000 - $20,000 / yr', mid: '$24,000 - $40,000 / yr', senior: '$45,000 - $75,000+ / yr', source: 'Remote4Africa & CareerBuddy 2026 Remote Benchmarks' },
+      usLocal: { junior: '$30,000 - $48,000 / yr', mid: '$60,000 - $90,000 / yr', senior: '$110,000+ / yr', source: 'Global Graphic Design Compensation 2026' }
     },
     stack: {
       Raster: ['Adobe Photoshop', 'Photopea'],
@@ -303,8 +308,9 @@ const DESIGN_CAREERS = [
       factors: ['Figma layout skills', 'Understanding of CSS box model and responsive breakpoints', 'Webflow or WordPress proficiency']
     },
     salary: {
-      kenya: { junior: 'KES 50,000 - 95,000 / mo', mid: 'KES 110,000 - 200,000 / mo', senior: 'KES 250,000+ / mo', source: 'Digital Agency Salary Survey 2026' },
-      international: { junior: '$35,000 - $55,000 / yr', mid: '$70,000 - $105,000 / yr', senior: '$130,000+ / yr', source: 'Global Web Design Compensation 2026' }
+      kenyaLocal: { junior: 'KES 50,000 - 95,000 / mo', mid: 'KES 110,000 - 200,000 / mo', senior: 'KES 250,000+ / mo', source: 'Digital Agency Salary Survey 2026' },
+      remoteFromKenyaUS: { junior: '$14,000 - $24,000 / yr', mid: '$28,000 - $46,000 / yr', senior: '$52,000 - $85,000+ / yr', source: 'Remote4Africa & CareerBuddy 2026 Remote Benchmarks' },
+      usLocal: { junior: '$35,000 - $55,000 / yr', mid: '$70,000 - $105,000 / yr', senior: '$130,000+ / yr', source: 'Global Web Design Compensation 2026' }
     },
     stack: {
       Design: ['Figma', 'Adobe XD'],
@@ -351,8 +357,9 @@ const DESIGN_CAREERS = [
       factors: ['Understanding of animation principles (anticipation, easing, follow-through)', 'Software proficiency in After Effects or Rive', 'Showreel quality']
     },
     salary: {
-      kenya: { junior: 'KES 60,000 - 110,000 / mo', mid: 'KES 130,000 - 240,000 / mo', senior: 'KES 300,000+ / mo', source: 'Creative Media Salary Index 2026' },
-      international: { junior: '$45,000 - $70,000 / yr', mid: '$85,000 - $130,000 / yr', senior: '$150,000+ / yr', source: 'Global Motion Design Index 2026' }
+      kenyaLocal: { junior: 'KES 60,000 - 110,000 / mo', mid: 'KES 130,000 - 240,000 / mo', senior: 'KES 300,000+ / mo', source: 'Creative Media Salary Index 2026' },
+      remoteFromKenyaUS: { junior: '$16,000 - $28,000 / yr', mid: '$34,000 - $56,000 / yr', senior: '$64,000 - $105,000+ / yr', source: 'Remote4Africa & CareerBuddy 2026 Remote Benchmarks' },
+      usLocal: { junior: '$45,000 - $70,000 / yr', mid: '$85,000 - $130,000 / yr', senior: '$150,000+ / yr', source: 'Global Motion Design Index 2026' }
     },
     stack: {
       Animation: ['Adobe After Effects', 'Rive', 'LottieFiles'],
@@ -399,8 +406,9 @@ const DESIGN_CAREERS = [
       factors: ['Strategic branding theory', 'Advanced vector illustration skills', 'Ability to articulate design rationale']
     },
     salary: {
-      kenya: { junior: 'KES 65,000 - 120,000 / mo', mid: 'KES 140,000 - 250,000 / mo', senior: 'KES 320,000+ / mo', source: 'Agency Brand Survey 2026' },
-      international: { junior: '$45,000 - $70,000 / yr', mid: '$90,000 - $135,000 / yr', senior: '$160,000+ / yr', source: 'Global Brand Design Index 2026' }
+      kenyaLocal: { junior: 'KES 65,000 - 120,000 / mo', mid: 'KES 140,000 - 250,000 / mo', senior: 'KES 320,000+ / mo', source: 'Agency Brand Survey 2026' },
+      remoteFromKenyaUS: { junior: '$16,000 - $28,000 / yr', mid: '$35,000 - $58,000 / yr', senior: '$66,000 - $108,000+ / yr', source: 'Remote4Africa & CareerBuddy 2026 Remote Benchmarks' },
+      usLocal: { junior: '$45,000 - $70,000 / yr', mid: '$90,000 - $135,000 / yr', senior: '$160,000+ / yr', source: 'Global Brand Design Index 2026' }
     },
     stack: {
       Vector: ['Adobe Illustrator', 'Vectorstyler'],
@@ -447,8 +455,9 @@ const DESIGN_CAREERS = [
       factors: ['Understanding of human-computer interaction (HCI)', 'Advanced prototyping skills', 'Attention to detail']
     },
     salary: {
-      kenya: { junior: 'KES 75,000 - 130,000 / mo', mid: 'KES 160,000 - 280,000 / mo', senior: 'KES 350,000+ / mo', source: 'Tech Design Compensation 2026' },
-      international: { junior: '$50,000 - $75,000 / yr', mid: '$95,000 - $140,000 / yr', senior: '$170,000+ / yr', source: 'Global IxD Compensation Index 2026' }
+      kenyaLocal: { junior: 'KES 75,000 - 130,000 / mo', mid: 'KES 160,000 - 280,000 / mo', senior: 'KES 350,000+ / mo', source: 'Tech Design Compensation 2026' },
+      remoteFromKenyaUS: { junior: '$18,000 - $30,000 / yr', mid: '$38,000 - $60,000 / yr', senior: '$72,000 - $115,000+ / yr', source: 'Remote4Africa & CareerBuddy 2026 Remote Benchmarks' },
+      usLocal: { junior: '$50,000 - $75,000 / yr', mid: '$95,000 - $140,000 / yr', senior: '$170,000+ / yr', source: 'Global IxD Compensation Index 2026' }
     },
     stack: {
       Prototyping: ['Figma Advanced Smart Animate', 'ProtoPie', 'Framer'],
@@ -494,8 +503,9 @@ const DESIGN_CAREERS = [
       factors: ['Advanced Figma variants, auto-layout, and tokens', 'Collaboration with engineering teams', 'Systematic thinking']
     },
     salary: {
-      kenya: { junior: 'KES 100,000 - 170,000 / mo', mid: 'KES 220,000 - 380,000 / mo', senior: 'KES 450,000+ / mo', source: 'Enterprise Tech Salary Index 2026' },
-      international: { junior: '$65,000 - $95,000 / yr', mid: '$120,000 - $175,000 / yr', senior: '$195,000+ / yr', source: 'Global Design Systems Compensation 2026' }
+      kenyaLocal: { junior: 'KES 100,000 - 170,000 / mo', mid: 'KES 220,000 - 380,000 / mo', senior: 'KES 450,000+ / mo', source: 'Enterprise Tech Salary Index 2026' },
+      remoteFromKenyaUS: { junior: '$24,000 - $38,000 / yr', mid: '$48,000 - $76,000 / yr', senior: '$88,000 - $138,000+ / yr', source: 'Remote4Africa & CareerBuddy 2026 Remote Benchmarks' },
+      usLocal: { junior: '$65,000 - $95,000 / yr', mid: '$120,000 - $175,000 / yr', senior: '$195,000+ / yr', source: 'Global Design Systems Compensation 2026' }
     },
     stack: {
       Figma: ['Variables', 'Component Properties', 'Auto Layout 5.0'],
@@ -995,69 +1005,75 @@ export default function DesignCategoryPage() {
             </div>
           </div>
 
-          {/* D. Salary Expectations */}
-          <div className="space-y-4 pt-2">
-            <div>
-              <h4 className="text-lg font-bold text-slate-900 dark:text-white">Salary Expectations</h4>
-              <p className="text-xs text-slate-500 dark:text-slate-400">
-                Verified salary benchmarks based on local hiring data and international remote compensation indexes.
-              </p>
+        {/* D. Salary Expectations */}
+{(() => {
+  const salaryCards = [
+    {
+      title: 'Kenya Local',
+      icon: <MapPin className="w-4 h-4 text-blue-500" />,
+      data: currentCareer.salary.kenyaLocal
+    },
+    {
+      title: 'Remote from Kenya (US)',
+      icon: <Globe className="w-4 h-4 text-teal-500" />,
+      data: currentCareer.salary.remoteFromKenyaUS
+    },
+    {
+      title: 'US Local',
+      icon: <Globe className="w-4 h-4 text-blue-500" />,
+      data: currentCareer.salary.usLocal
+    }
+  ];
+
+  const getTiers = (data) => [
+    { label: 'Junior (0-2 yrs):', value: data.junior, color: 'text-slate-900 dark:text-white', hasBorder: false },
+    { label: 'Mid-Level (2-5 yrs):', value: data.mid, color: 'text-blue-600 dark:text-blue-400', hasBorder: true },
+    { label: 'Senior (5+ yrs):', value: data.senior, color: 'text-teal-600 dark:text-teal-400', hasBorder: true }
+  ];
+
+  return (
+    <div className="space-y-4 pt-2">
+      <div>
+        <h4 className="text-lg font-bold text-slate-900 dark:text-white">Salary Expectations</h4>
+        <p className="text-xs text-slate-500 dark:text-slate-400">
+          Verified salary benchmarks based on local hiring data and international remote compensation indexes.
+        </p>
+      </div>
+
+      <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+        {salaryCards.map(({ title, icon, data }) => (
+          <div
+            key={title}
+            className="bg-white dark:bg-slate-900/50 border border-slate-200 dark:border-slate-700/80 p-5 rounded-2xl space-y-4 shadow-2xs"
+          >
+            <div className="flex items-center justify-between pb-3 border-b border-slate-100 dark:border-slate-800">
+              <span className="font-bold text-slate-900 dark:text-white text-sm flex items-center gap-1.5">
+                {icon} {title}
+              </span>
+              <span className="text-[10px] text-slate-400 font-mono">Verified 2026</span>
             </div>
 
-            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
-              <div className="bg-white dark:bg-slate-900/50 border border-slate-200 dark:border-slate-700/80 p-5 rounded-2xl space-y-4 shadow-2xs">
-                <div className="flex items-center justify-between pb-3 border-b border-slate-100 dark:border-slate-800">
-                  <span className="font-bold text-slate-900 dark:text-white text-sm flex items-center gap-1.5">
-                    <MapPin className="w-4 h-4 text-blue-500" /> Kenya Market
-                  </span>
-                  <span className="text-[10px] text-slate-400 font-mono">Verified 2026</span>
+            <div className="space-y-2.5 text-xs">
+              {getTiers(data).map(({ label, value, color, hasBorder }) => (
+                <div
+                  key={label}
+                  className={`flex justify-between items-center py-1 ${hasBorder ? 'border-t border-slate-100 dark:border-slate-800' : ''}`}
+                >
+                  <span className="text-slate-500 dark:text-slate-400">{label}</span>
+                  <span className={`font-bold ${color}`}>{value}</span>
                 </div>
-                <div className="space-y-2.5 text-xs">
-                  <div className="flex justify-between items-center py-1">
-                    <span className="text-slate-500 dark:text-slate-400">Junior (0-2 yrs):</span>
-                    <span className="font-bold text-slate-900 dark:text-white">{currentCareer.salary.kenya.junior}</span>
-                  </div>
-                  <div className="flex justify-between items-center py-1 border-t border-slate-100 dark:border-slate-800">
-                    <span className="text-slate-500 dark:text-slate-400">Mid-Level (2-5 yrs):</span>
-                    <span className="font-bold text-blue-600 dark:text-blue-400">{currentCareer.salary.kenya.mid}</span>
-                  </div>
-                  <div className="flex justify-between items-center py-1 border-t border-slate-100 dark:border-slate-800">
-                    <span className="text-slate-500 dark:text-slate-400">Senior (5+ yrs):</span>
-                    <span className="font-bold text-teal-600 dark:text-teal-400">{currentCareer.salary.kenya.senior}</span>
-                  </div>
-                </div>
-                <p className="text-[10px] text-slate-400 pt-2 border-t border-slate-100 dark:border-slate-800 italic">
-                  Source: {currentCareer.salary.kenya.source}
-                </p>
-              </div>
-
-              <div className="bg-white dark:bg-slate-900/50 border border-slate-200 dark:border-slate-700/80 p-5 rounded-2xl space-y-4 shadow-2xs">
-                <div className="flex items-center justify-between pb-3 border-b border-slate-100 dark:border-slate-800">
-                  <span className="font-bold text-slate-900 dark:text-white text-sm flex items-center gap-1.5">
-                    <Globe className="w-4 h-4 text-blue-500" /> International / Remote
-                  </span>
-                  <span className="text-[10px] text-slate-400 font-mono">Verified 2026</span>
-                </div>
-                <div className="space-y-2.5 text-xs">
-                  <div className="flex justify-between items-center py-1">
-                    <span className="text-slate-500 dark:text-slate-400">Junior (0-2 yrs):</span>
-                    <span className="font-bold text-slate-900 dark:text-white">{currentCareer.salary.international.junior}</span>
-                  </div>
-                  <div className="flex justify-between items-center py-1 border-t border-slate-100 dark:border-slate-800">
-                    <span className="text-slate-500 dark:text-slate-400">Mid-Level (2-5 yrs):</span>
-                    <span className="font-bold text-blue-600 dark:text-blue-400">{currentCareer.salary.international.mid}</span>
-                  </div>
-                  <div className="flex justify-between items-center py-1 border-t border-slate-100 dark:border-slate-800">
-                    <span className="text-slate-500 dark:text-slate-400">Senior (5+ yrs):</span>
-                    <span className="font-bold text-teal-600 dark:text-teal-400">{currentCareer.salary.international.senior}</span>
-                  </div>
-                </div>
-                <p className="text-[10px] text-slate-400 pt-2 border-t border-slate-100 dark:border-slate-800 italic">
-                  Source: {currentCareer.salary.international.source}
-                </p>
-              </div>
+              ))}
             </div>
+
+            <p className="text-[10px] text-slate-400 pt-2 border-t border-slate-100 dark:border-slate-800 italic">
+              Source: {data.source}
+            </p>
           </div>
+        ))}
+      </div>
+    </div>
+  );
+})()}
 
           {/* E. Technology Stack */}
           <div className="space-y-3 pt-2">
