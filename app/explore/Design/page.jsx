@@ -710,19 +710,22 @@ const RELATED_CAREERS = [
     id:1,
     title:'Frontend & Backend',
     name:'Web Development →',
-    desc:'Build applications, responsive UIs, and server REST APIs.'
+    desc:'Build applications, responsive UIs, and server REST APIs.',
+    href:"explore/web-development"
   },
   {
     id:2,
     title:'Data & Intelligence',
     name:'Artificial Interligence →',
-    desc:'Machine learning models, prompt engineering, and LLM APIs.'
+    desc:'Machine learning models, prompt engineering, and LLM APIs.',
+    href:"explore/AI"
   },
   {
     id:3,
     title:'Analytics & Python',
     name:'Data Science →',
-    desc:'Data analysis, statistical modeling, and business insights.'
+    desc:'Data analysis, statistical modeling, and business insights.',
+    href:"explore/Data-science"
   }
 ]
 
@@ -1415,7 +1418,7 @@ export default function DesignCategoryPage() {
           
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-5">
             {RELATED_CAREERS.map(career=>(
-              <a  href="/explore/web-development" className="p-5 rounded-2xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700/80 hover:border-blue-500 transition group" key={career.id}>
+              <a  href={career.href} className="p-5 rounded-2xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700/80 hover:border-blue-500 transition group" key={career.id}>
                 <span className="text-xs text-blue-600 dark:text-blue-400 font-semibold block">{career.title}</span>
                 <h4 className="font-bold text-slate-900 dark:text-white text-base mt-1 group-hover:text-blue-600 dark:group-hover:text-blue-300 transition">{career.name}</h4>
                 <p className="text-xs text-slate-600 dark:text-slate-400 mt-1">{career.desc}</p>
