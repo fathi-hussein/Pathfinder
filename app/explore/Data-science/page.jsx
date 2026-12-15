@@ -1571,13 +1571,13 @@ export default function DataSciencePage() {
               <p className="text-xs text-slate-600 dark:text-slate-400 mt-1">Build responsive UIs, full-stack apps, and server REST APIs.</p>
             </a>
 
-            <a href="/explore/cyber-security" className="p-5 rounded-2xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700/80 hover:border-emerald-500 transition group">
+            <a href="/explore/Cyber-security" className="p-5 rounded-2xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700/80 hover:border-emerald-500 transition group">
               <span className="text-xs text-emerald-600 dark:text-emerald-400 font-semibold block">Security & Defense</span>
               <h4 className="font-bold text-slate-900 dark:text-white text-base mt-1 group-hover:text-emerald-600 dark:group-hover:text-emerald-300 transition">Cybersecurity →</h4>
               <p className="text-xs text-slate-600 dark:text-slate-400 mt-1">Network security, ethical hacking, and vulnerability testing.</p>
             </a>
 
-            <a href="/explore/artificial-intelligence" className="p-5 rounded-2xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700/80 hover:border-emerald-500 transition group">
+            <a href="/explore/AI" className="p-5 rounded-2xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700/80 hover:border-emerald-500 transition group">
               <span className="text-xs text-emerald-600 dark:text-emerald-400 font-semibold block">Intelligence & Innovation</span>
               <h4 className="font-bold text-slate-900 dark:text-white text-base mt-1 group-hover:text-emerald-600 dark:group-hover:text-emerald-300 transition">Artificial Intelligence →</h4>
               <p className="text-xs text-slate-600 dark:text-slate-400 mt-1">Machine learning models, prompt engineering, and LLM APIs.</p>
