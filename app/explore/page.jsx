@@ -31,7 +31,7 @@ export default function Page() {
       id: 'web-dev',
       title: 'Web Development',
       href: '/explore/web-development',
-      count: '120+ Resources',
+      count: '12+ Resources',
       desc: 'Frontend, backend, and full-stack frameworks.',
       icon: Code2,
       
@@ -40,7 +40,7 @@ export default function Page() {
       id: 'cybersecurity',
       title: 'Cybersecurity',
       href: '/explore/Cyber-security',
-      count: '85+ Resources',
+      count: '10+ Resources',
       desc: 'Ethical hacking, network security, and defense.',
       icon: ShieldAlert,
     },
@@ -48,7 +48,7 @@ export default function Page() {
       id: 'ai',
       title: 'Artificial Intelligence',
       href: '/explore/AI',
-      count: '95+ Resources',
+      count: '9+ Resources',
       desc: 'Machine learning, prompt engineering, and LLMs.',
       icon: BrainCircuit,
     },
@@ -56,7 +56,7 @@ export default function Page() {
       id: 'data-science',
       title: 'Data Science',
       href: '/explore/Data-science',
-      count: '70+ Resources',
+      count: '11+ Resources',
       desc: 'Data analysis, visualization, and Python tools.',
       icon: Database,
     },
@@ -64,7 +64,7 @@ export default function Page() {
       id: 'design',
       title: 'Design & UI/UX',
       href: '/explore/Design',
-      count: '60+ Resources',
+      count: '12+ Resources',
       desc: 'User research, wireframing, and interface design.',
       icon: Palette,
     },
@@ -72,7 +72,7 @@ export default function Page() {
       id: 'other',
       title: 'Other Skills',
       href: '/explore/other-skills',
-      count: '110+ Resources',
+      count: '0 Resources',
       desc: 'Cloud computing, DevOps, and soft skills.',
       icon: Layers,
     },
@@ -126,30 +126,7 @@ export default function Page() {
     },
   ];
 
-  // Learning Guides
-  const guides = [
-    {
-      id: 'guide-1',
-      title: 'Is Web Development Still Worth Learning?',
-      desc: 'An honest analysis of industry demand, career trajectories, and necessary skills for modern learners.',
-      category: 'Career Insights',
-      readTime: '6 min read',
-    },
-    {
-      id: 'guide-2',
-      title: 'Getting Started in Cybersecurity: A Beginner’s Roadmap',
-      desc: 'Step-by-step guidance on certifications, lab environments, and core concepts to master first.',
-      category: 'Roadmap',
-      readTime: '8 min read',
-    },
-    {
-      id: 'guide-3',
-      title: 'Understanding Artificial Intelligence & Machine Learning',
-      desc: 'Demystifying key terminology, foundational tools, and practical entry points for non-experts.',
-      category: 'Tech Foundations',
-      readTime: '5 min read',
-    },
-  ];
+ 
 
   return (
     <div className="min-h-screen bg-[#F4F7FC] dark:bg-slate-900 text-slate-900 dark:text-slate-100 font-sans transition-colors duration-200">

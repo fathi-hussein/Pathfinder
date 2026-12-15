@@ -527,6 +527,227 @@ const DATA_OPPORTUNITIES = [
     verifiedDate: 'Verified 2026',
     url: 'https://mastercardfdn.org/all-work/scholars-program/',
     desc: 'Full scholarships covering tuition, accommodation, and stipend for talented African students pursuing degrees in computing and data.'
+  },
+  {
+    id: 'ds-opp-5',
+    type: 'Course',
+    title: 'Google Data Analytics Professional Certificate',
+    provider: 'Google (Coursera)',
+    price: 'Free Audit / Paid Certificate',
+    location: 'Online / Remote',
+    deadline: 'Self-Paced',
+    status: 'Open',
+    verifiedDate: 'Verified Dec 2026',
+    url: 'https://www.coursera.org/courses?query=free&skills=Data%20Analysis',
+    desc: 'Covers data cleaning, analysis, visualization, SQL, R, and Tableau with hands-on projects for aspiring data analysts.'
+  },
+  {
+    id: 'ds-opp-6',
+    type: 'Course',
+    title: 'IBM Data Science Professional Certificate',
+    provider: 'IBM (Coursera)',
+    price: 'Free Audit / Paid Certificate',
+    location: 'Online / Remote',
+    deadline: 'Self-Paced',
+    status: 'Open',
+    verifiedDate: 'Verified Dec 2026',
+    url: 'https://www.coursera.org/courses?query=free&skills=Data%20Science',
+    desc: 'Multi-course data science track covering Python, data visualization, SQL, machine learning, and a capstone project.'
+  },
+  {
+    id: 'ds-opp-7',
+    type: 'Course',
+    title: "CS50's Introduction to Programming with Python",
+    provider: 'Harvard University (edX)',
+    price: 'Free Audit / Paid Certificate',
+    location: 'Online / Remote',
+    deadline: 'Self-Paced',
+    status: 'Open',
+    verifiedDate: 'Verified Dec 2026',
+    url: 'https://www.dataexpertise.in/best-free-data-science-courses-2026/',
+    desc: 'Builds strong Python programming fundamentals including exceptions, unit tests, file I/O, and libraries used in data workflows.'
+  },
+  {
+    id: 'ds-opp-8',
+    type: 'Course',
+    title: 'Practical Deep Learning for Coders',
+    provider: 'fast.ai',
+    price: '100% Free',
+    location: 'Online / Remote',
+    deadline: 'Self-Paced',
+    status: 'Open',
+    verifiedDate: 'Verified Dec 2026',
+    url: 'https://www.dataexpertise.in/best-free-data-science-courses-2026/',
+    desc: 'Hands-on deep learning course teaching how to build and train neural networks for vision, NLP, and tabular data.'
+  },
+  {
+    id: 'ds-opp-9',
+    type: 'Course',
+    title: 'Microsoft Power BI Data Analyst Professional Certificate',
+    provider: 'Microsoft (Coursera)',
+    price: 'Free Audit / Paid Certificate',
+    location: 'Online / Remote',
+    deadline: 'Self-Paced',
+    status: 'Open',
+    verifiedDate: 'Verified Dec 2026',
+    url: 'https://www.coursera.org/courses?query=free&skills=Data%20Analysis',
+    desc: 'Develops skills in Power BI, DAX, dashboard creation, data modeling, data preparation, and business intelligence.'
+  },
+  {
+    id: 'ds-opp-10',
+    type: 'Course',
+    title: 'Databases and SQL for Data Science with Python',
+    provider: 'IBM (Coursera)',
+    price: 'Free Audit / Paid Certificate',
+    location: 'Online / Remote',
+    deadline: 'Self-Paced',
+    status: 'Open',
+    verifiedDate: 'Verified Dec 2026',
+    url: 'https://www.coursera.org/courses?query=free&skills=Data%20Analysis',
+    desc: 'Teaches relational databases, SQL querying, Jupyter notebooks, and querying data directly from Python.'
+  },
+  {
+    id: 'ds-opp-11',
+    type: 'Course',
+    title: 'Python for Data Science & AI: Hands-On Development',
+    provider: 'IBM (Coursera)',
+    price: 'Free Audit / Paid Certificate',
+    location: 'Online / Remote',
+    deadline: 'Self-Paced',
+    status: 'Open',
+    verifiedDate: 'Verified Dec 2026',
+    url: 'https://www.coursera.org/courses?query=free&skills=Data%20Analysis',
+    desc: 'Introduces Python data structures, APIs, NumPy, and Pandas for data manipulation and analysis.'
+  },
+  {
+    id: 'ds-opp-12',
+    type: 'Course',
+    title: 'Excel for Data Analysis: Essential Skills & Techniques',
+    provider: 'IBM (Coursera)',
+    price: 'Free Audit / Paid Certificate',
+    location: 'Online / Remote',
+    deadline: 'Self-Paced',
+    status: 'Open',
+    verifiedDate: 'Verified Dec 2026',
+    url: 'https://www.coursera.org/courses?query=free&skills=Data%20Science',
+    desc: 'Covers spreadsheet data cleaning, formulas, pivot tables, charts, and exploratory data analysis.'
+  },
+  {
+    id: 'ds-opp-13',
+    type: 'Course',
+    title: 'Data Analytics Foundations: Turn Data into Insights',
+    provider: 'IBM (Coursera)',
+    price: 'Free Audit / Paid Certificate',
+    location: 'Online / Remote',
+    deadline: 'Self-Paced',
+    status: 'Open',
+    verifiedDate: 'Verified Dec 2026',
+    url: 'https://www.coursera.org/courses?query=free&skills=Data%20Science',
+    desc: 'Explores data wrangling, ETL concepts, data warehousing, visualization, and data storytelling.'
+  },
+  {
+    id: 'ds-opp-14',
+    type: 'Course',
+    title: 'ChatGPT & Generative AI for Data Analytics',
+    provider: 'Maven Analytics (Coursera)',
+    price: 'Free Audit / Paid Certificate',
+    location: 'Online / Remote',
+    deadline: 'Self-Paced',
+    status: 'Open',
+    verifiedDate: 'Verified Dec 2026',
+    url: 'https://www.coursera.org/courses?query=free&skills=Data%20Science',
+    desc: 'Applies AI assistants, prompt engineering, SQL, Python, Excel, and Power BI to modern analytics workflows.'
+  },
+  {
+    id: 'ds-opp-15',
+    type: 'Course',
+    title: 'Microsoft Azure Data Science (Microsoft Learn)',
+    provider: 'Microsoft Learn',
+    price: 'Free',
+    location: 'Online / Remote',
+    deadline: 'Self-Paced',
+    status: 'Open',
+    verifiedDate: 'Verified Dec 2026',
+    url: 'https://www.dataexpertise.in/best-free-data-science-courses-2026/',
+    desc: 'Free self-paced modules covering cloud data science workflows, machine learning, and Azure tools.'
+  },
+  {
+    id: 'ds-opp-16',
+    type: 'Bootcamp',
+    title: 'Data Science Bootcamp',
+    provider: 'Moringa School',
+    price: 'KES 174,000 - KES 200,000',
+    location: 'Kenya (Hybrid & Remote)',
+    deadline: '2027-02-22 (Cohort Start)',
+    status: 'Upcoming',
+    verifiedDate: 'Verified Dec 2026',
+    url: 'https://moringaschool.com/courses/data-science/',
+    desc: 'Project-based data science bootcamp (31 weeks full-time or 50 weeks part-time) covering Python, SQL, ML, LLMs, MLOps, and graduate career support.'
+  },
+  {
+    id: 'ds-opp-17',
+    type: 'Bootcamp',
+    title: 'Data Science and Analytics',
+    provider: 'LuxDevHQ (Lux Tech Academy)',
+    price: 'KES 50,000 Online / KES 57,500 In-Person',
+    location: 'Nairobi, Kenya & Online',
+    deadline: 'January 2027 Cohort',
+    status: 'Upcoming',
+    verifiedDate: 'Verified Dec 2026',
+    url: 'https://mctaba.com/learn/compare/best-data-science-bootcamps-africa',
+    desc: 'Six-to-eight-month beginner-friendly data science and analytics program with monthly projects, a capstone, and an internship stage.'
+  },
+  {
+    id: 'ds-opp-18',
+    type: 'Bootcamp',
+    title: 'Data Science to AI Engineering',
+    provider: 'McTaba Labs',
+    price: 'KES 120,000 Upfront / KES 140,000 Standard',
+    location: 'Nairobi Hybrid (Weekdays Online / Saturdays In-Person)',
+    deadline: '2027-01-11',
+    status: 'Upcoming',
+    verifiedDate: 'Verified Dec 2026',
+    url: 'https://mctaba.com/learn/compare/best-data-science-bootcamps-africa',
+    desc: 'Five-month full-time or eight-month part-time program taking beginners from data fundamentals to deploying models with weekly projects and a team capstone.'
+  },
+  {
+    id: 'ds-opp-19',
+    type: 'Bootcamp',
+    title: 'Data Science Core',
+    provider: 'Zindua School',
+    price: 'KES 130,000 Upfront / KES 150,000 in 5 Payments',
+    location: 'Kenya (Hybrid / Remote)',
+    deadline: '2027-01-04 (Part-Time Cohort)',
+    status: 'Upcoming',
+    verifiedDate: 'Verified Dec 2026',
+    url: 'https://mctaba.com/learn/compare/best-data-science-bootcamps-africa',
+    desc: 'Five-month full-time or eight-month part-time data science program featuring weekly projects and a deployed final capstone.'
+  },
+  {
+    id: 'ds-opp-20',
+    type: 'Bootcamp',
+    title: 'Data Science with AI',
+    provider: 'Digital Regenesys',
+    price: 'KES 270,400 (Installments Offered)',
+    location: 'Online / Kenya',
+    deadline: 'Rolling / Cohort-Based',
+    status: 'Open',
+    verifiedDate: 'Verified Dec 2026',
+    url: 'https://mctaba.com/learn/compare/best-data-science-bootcamps-africa',
+    desc: 'Twenty-four-week live and self-paced online program covering data science and AI fundamentals with a deployed capstone project.'
+  },
+  {
+    id: 'ds-opp-21',
+    type: 'Internship',
+    title: 'Data Science and/or Artificial Intelligence Intern',
+    provider: 'Public Service Commission Kenya (PSCK)',
+    price: 'Check PSCK Internship Terms',
+    location: 'Nairobi / Kenya',
+    deadline: 'Check Listing',
+    status: 'Open',
+    verifiedDate: 'Verified Dec 2026',
+    url: 'https://www.myjobmag.co.ke/jobs-by-title/data-science-and-analytics-interns',
+    desc: 'Public-sector internship intake for diploma and bachelor’s graduates in data science, analytics, or AI.'
   }
 ];
 
@@ -718,19 +939,19 @@ export default function DataSciencePage() {
               {/* Statistics Row */}
               <div className="pt-4 grid grid-cols-2 sm:grid-cols-4 gap-4">
                 <div className="bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700/70 p-3.5 rounded-xl text-center">
-                  <span className="block text-xl font-bold text-emerald-600 dark:text-emerald-400">16+</span>
+                  <span className="block text-xl font-bold text-emerald-600 dark:text-emerald-400">11+</span>
                   <span className="text-xs text-slate-500 dark:text-slate-400 font-medium">Available Courses</span>
                 </div>
                 <div className="bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700/70 p-3.5 rounded-xl text-center">
-                  <span className="block text-xl font-bold text-teal-600 dark:text-teal-400">6+</span>
+                  <span className="block text-xl font-bold text-teal-600 dark:text-teal-400">5+</span>
                   <span className="text-xs text-slate-500 dark:text-slate-400 font-medium">Available Bootcamps</span>
                 </div>
                 <div className="bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700/70 p-3.5 rounded-xl text-center">
-                  <span className="block text-xl font-bold text-blue-600 dark:text-blue-400">10+</span>
+                  <span className="block text-xl font-bold text-blue-600 dark:text-blue-400">1+</span>
                   <span className="text-xs text-slate-500 dark:text-slate-400 font-medium">Internships</span>
                 </div>
                 <div className="bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700/70 p-3.5 rounded-xl text-center">
-                  <span className="block text-xl font-bold text-amber-600 dark:text-amber-400">5+</span>
+                  <span className="block text-xl font-bold text-amber-600 dark:text-amber-400">1</span>
                   <span className="text-xs text-slate-500 dark:text-slate-400 font-medium">Scholarships</span>
                 </div>
               </div>

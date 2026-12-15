@@ -583,9 +583,242 @@ const AI_OPPORTUNITIES = [
     verifiedDate: 'Verified 2026',
     url: 'https://deepmind.google/sustainability-and-society/education/scholarships/',
     desc: 'Financial support for underrepresented students pursuing postgraduate master’s degrees in artificial intelligence and machine learning.'
+  },
+  {
+    id: 'opp-5',
+    type: 'Course',
+    title: 'Deep Learning Specialization',
+    provider: 'DeepLearning.AI',
+    price: 'Free Audit / Paid Certificate',
+    location: 'Online / Remote',
+    deadline: 'Self-Paced',
+    status: 'Open',
+    verifiedDate: 'Verified 2026',
+    url: 'https://www.coursera.org/courses?query=deeplearning.ai',
+    desc: 'Build and train neural networks, CNNs, and sequence models while mastering hyperparameter tuning and deep learning best practices.'
+  },
+  {
+    id: 'opp-6',
+    type: 'Course',
+    title: 'Generative AI with Large Language Models',
+    provider: 'DeepLearning.AI',
+    price: 'Free Audit / Paid Certificate',
+    location: 'Online / Remote',
+    deadline: 'Self-Paced',
+    status: 'Open',
+    verifiedDate: 'Verified 2026',
+    url: 'https://www.coursera.org/courses?query=deeplearning.ai',
+    desc: 'Learn transformer architectures, fine-tuning, RLHF, evaluation, and deployment workflows for large language model applications.'
+  },
+  {
+    id: 'opp-7',
+    type: 'Course',
+    title: 'Agentic AI',
+    provider: 'DeepLearning.AI',
+    price: 'Free Audit / Paid Certificate',
+    location: 'Online / Remote',
+    deadline: 'Self-Paced',
+    status: 'Open',
+    verifiedDate: 'Verified 2026',
+    url: 'https://www.coursera.org/courses?query=deeplearning.ai',
+    desc: 'Design and evaluate agentic AI workflows, tool calling, orchestration patterns, and automated software pipelines.'
+  },
+  {
+    id: 'opp-8',
+    type: 'Course',
+    title: 'AI For Everyone',
+    provider: 'DeepLearning.AI',
+    price: 'Free Audit / Paid Certificate',
+    location: 'Online / Remote',
+    deadline: 'Self-Paced',
+    status: 'Open',
+    verifiedDate: 'Verified 2026',
+    url: 'https://www.coursera.org/courses?query=deeplearning.ai',
+    desc: 'Understand AI workflows, machine learning and data science projects, and responsible AI adoption across organizations.'
+  },
+  {
+    id: 'opp-9',
+    type: 'Course',
+    title: 'Mathematics for Machine Learning and Data Science',
+    provider: 'DeepLearning.AI',
+    price: 'Free Audit / Paid Certificate',
+    location: 'Online / Remote',
+    deadline: 'Self-Paced',
+    status: 'Open',
+    verifiedDate: 'Verified 2026',
+    url: 'https://www.coursera.org/courses?query=deeplearning.ai',
+    desc: 'Build core math foundations in linear algebra, calculus, probability, and statistics tailored for machine learning.'
+  },
+  {
+    id: 'opp-10',
+    type: 'Course',
+    title: 'Neural Networks and Deep Learning',
+    provider: 'DeepLearning.AI',
+    price: 'Free Audit / Paid Certificate',
+    location: 'Online / Remote',
+    deadline: 'Self-Paced',
+    status: 'Open',
+    verifiedDate: 'Verified 2026',
+    url: 'https://www.coursera.org/courses?query=deeplearning.ai',
+    desc: 'Implement foundational neural networks and backpropagation to understand how deep learning models learn from data.'
+  },
+  {
+    id: 'opp-11',
+    type: 'Course',
+    title: 'IBM AI Engineering Professional Certificate',
+    provider: 'IBM',
+    price: 'Subscription / Audit',
+    location: 'Online / Remote',
+    deadline: 'Self-Paced',
+    status: 'Open',
+    verifiedDate: 'Verified 2026',
+    url: 'https://www.coursera.org/courses?query=hugging%20face',
+    desc: 'Develop practical skills in PyTorch, TensorFlow, Keras, deep learning, and generative AI engineering workflows.'
+  },
+  {
+    id: 'opp-12',
+    type: 'Course',
+    title: 'Machine Learning with Scikit-learn, PyTorch & Hugging Face',
+    provider: 'Coursera',
+    price: 'Subscription / Audit',
+    location: 'Online / Remote',
+    deadline: 'Self-Paced',
+    status: 'Open',
+    verifiedDate: 'Verified 2026',
+    url: 'https://www.coursera.org/courses?query=hugging%20face',
+    desc: 'Train classical ML and deep learning models using scikit-learn, PyTorch, and Hugging Face tools.'
+  },
+  {
+    id: 'opp-13',
+    type: 'Course',
+    title: 'MLOps | Machine Learning Operations',
+    provider: 'Duke University',
+    price: 'Subscription / Audit',
+    location: 'Online / Remote',
+    deadline: 'Self-Paced',
+    status: 'Open',
+    verifiedDate: 'Verified 2026',
+    url: 'https://www.coursera.org/courses?query=hugging%20face',
+    desc: 'Deploy, monitor, and maintain machine learning models in production across cloud and CI/CD pipelines.'
+  },
+  {
+    id: 'opp-14',
+    type: 'Course',
+    title: 'Getting Started with Hugging Face Transformers',
+    provider: 'Hugging Face',
+    price: 'Free / Platform Access',
+    location: 'Online / Remote',
+    deadline: 'Self-Paced',
+    status: 'Open',
+    verifiedDate: 'Verified 2026',
+    url: 'https://www.coursera.org/courses?query=hugging%20face',
+    desc: 'Learn how to load, run, and adapt transformer models for natural language and multimodal tasks.'
+  },
+  {
+    id: 'opp-15',
+    type: 'Course',
+    title: 'Selecting the Right LLM with Hugging Face',
+    provider: 'Coursera',
+    price: 'Subscription / Audit',
+    location: 'Online / Remote',
+    deadline: 'Self-Paced',
+    status: 'Open',
+    verifiedDate: 'Verified 2026',
+    url: 'https://www.coursera.org/courses?query=hugging%20face',
+    desc: 'Compare and evaluate open-source large language models and retrieval-augmented generation approaches.'
+  },
+  {
+    id: 'opp-16',
+    type: 'Course',
+    title: 'DeepLearning.AI Data Engineering',
+    provider: 'DeepLearning.AI',
+    price: 'Subscription / Audit',
+    location: 'Online / Remote',
+    deadline: 'Self-Paced',
+    status: 'Open',
+    verifiedDate: 'Verified 2026',
+    url: 'https://www.coursera.org/courses?query=deeplearning.ai',
+    desc: 'Build reliable data pipelines, transformation workflows, and data infrastructure supporting analytics and AI.'
+  },
+  {
+    id: 'opp-17',
+    type: 'Bootcamp',
+    title: 'AI Bootcamp 2027',
+    provider: 'Empat School',
+    price: 'Free',
+    location: 'Online (Eligibility Restrictions Apply)',
+    deadline: 'December 21, 2026',
+    status: 'Open',
+    verifiedDate: 'Verified 2026',
+    url: 'https://empat.school/en/',
+    desc: 'Three-week intensive bootcamp building an AI-agent-assisted cloud product with mentorship and top-performer internship selection.'
+  },
+  {
+    id: 'opp-18',
+    type: 'Bootcamp',
+    title: 'Andela AI Engineering Bootcamp 2026',
+    provider: 'Andela',
+    price: 'Free',
+    location: 'Remote / Program Cohort',
+    deadline: 'February 11, 2026 (Cohort Listed)',
+    status: 'Closed',
+    verifiedDate: 'Verified 2026',
+    url: 'https://www.opportunitiesforafricans.com/the-andela-ai-engineering-bootcamp-2026/',
+    desc: 'Ten-week intensive engineering training focused on enterprise AI workflows, APIs, and applied LLM systems.'
+  },
+  {
+    id: 'opp-19',
+    type: 'Internship',
+    title: 'FlyRank AI Internship (Kenya Track)',
+    provider: 'FlyRank',
+    price: 'Free',
+    location: 'Kenya & Remote',
+    deadline: 'Rolling / Waitlist',
+    status: 'Open',
+    verifiedDate: 'Verified 2026',
+    url: 'https://internship.flyrank.ai/kenya-ai-internship',
+    desc: 'Self-paced remote AI internship with tracks in machine learning, front-end and back-end AI engineering, and AI fluency.'
+  },
+  {
+    id: 'opp-20',
+    type: 'Internship',
+    title: 'UNDP Digital, AI and Innovation Internship',
+    provider: 'UNDP',
+    price: 'Paid Stipend ($200-$500/mo reported)',
+    location: 'Remote / Global',
+    deadline: 'September 30, 2026 (2026 Call)',
+    status: 'Closed',
+    verifiedDate: 'Verified 2026',
+    url: 'https://scholarshipgoat.com/scholarships/remote-jobs/',
+    desc: 'Remote internship supporting digital transformation, AI systems, data analytics, and innovation policy initiatives.'
+  },
+  {
+    id: 'opp-21',
+    type: 'Scholarship',
+    title: 'OpenAI Foundation Fellowship 2027',
+    provider: 'OpenAI Foundation',
+    price: 'Paid Fellowship + API Credits',
+    location: 'Host Nonprofit / Global',
+    deadline: 'January 6, 2027',
+    status: 'Open',
+    verifiedDate: 'Verified 2026',
+    url: 'https://www.opportunitiesforafricans.com/the-openai-foundation-fellowship-2027-for-ai-engineers/',
+    desc: 'Two-year fellowship placing experienced software and AI engineers with nonprofits alongside technical mentorship.'
+  },
+  {
+    id: 'opp-22',
+    type: 'Scholarship',
+    title: 'AI Research Fellowship for Inclusive Finance Governance',
+    provider: 'Center for Financial Inclusion (CFI)',
+    price: 'Up to USD $50,000 Funding',
+    location: 'Global',
+    deadline: 'March 1, 2027',
+    status: 'Open',
+    verifiedDate: 'Verified 2026',
+    url: 'https://www2.fundsforngos.org/fellowships/applications-open-ai-research-fellowship-for-inclusive-finance-governance/',
+    desc: 'Twelve-month research fellowship supporting policy and governance research on AI in inclusive financial systems.'
   }
 ];
-
 // ==========================================
 // AI TOOLS DATASET
 // ==========================================
@@ -785,19 +1018,19 @@ export default function ArtificialIntelligencePage() {
               {/* Statistics Row */}
               <div className="pt-4 grid grid-cols-2 sm:grid-cols-4 gap-4">
                 <div className="bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700/70 p-3.5 rounded-xl text-center">
-                  <span className="block text-xl font-bold text-blue-600 dark:text-blue-400">18+</span>
+                  <span className="block text-xl font-bold text-blue-600 dark:text-blue-400">12+</span>
                   <span className="text-xs text-slate-500 dark:text-slate-400 font-medium">Available Courses</span>
                 </div>
                 <div className="bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700/70 p-3.5 rounded-xl text-center">
-                  <span className="block text-xl font-bold text-indigo-600 dark:text-indigo-400">7+</span>
+                  <span className="block text-xl font-bold text-indigo-600 dark:text-indigo-400">2+</span>
                   <span className="text-xs text-slate-500 dark:text-slate-400 font-medium">Available Bootcamps</span>
                 </div>
                 <div className="bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700/70 p-3.5 rounded-xl text-center">
-                  <span className="block text-xl font-bold text-emerald-600 dark:text-emerald-400">12+</span>
+                  <span className="block text-xl font-bold text-emerald-600 dark:text-emerald-400">2+</span>
                   <span className="text-xs text-slate-500 dark:text-slate-400 font-medium">Internships</span>
                 </div>
                 <div className="bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700/70 p-3.5 rounded-xl text-center">
-                  <span className="block text-xl font-bold text-amber-600 dark:text-amber-400">6+</span>
+                  <span className="block text-xl font-bold text-amber-600 dark:text-amber-400">2+</span>
                   <span className="text-xs text-slate-500 dark:text-slate-400 font-medium">Scholarships</span>
                 </div>
               </div>
