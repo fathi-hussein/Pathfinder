@@ -5,6 +5,7 @@ import {
   Compass,
   Target,
   ArrowRight,
+  ExternalLink,
   Sparkles,
   CheckCircle2,
   BookOpen,
@@ -33,7 +34,7 @@ export default function PathfinderAboutSection() {
           </h1>
           
           <p className="text-base sm:text-lg lg:text-xl text-slate-600 dark:text-slate-300 max-w-2xl mx-auto leading-relaxed font-normal">
-            Pathfinder helps you discover technology careers, explore the skills they require, compare career opportunities, and find learning resources to help you get started.
+            Discover tech careers, map required skills, compare opportunities, and find learning resources in one place.
           </p>
           
           <div className="pt-4 flex flex-col sm:flex-row items-center justify-center gap-4">
@@ -56,7 +57,7 @@ export default function PathfinderAboutSection() {
           <span className="text-xs font-bold text-blue-600 dark:text-blue-400 uppercase tracking-widest">The Challenge</span>
           <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight">Why Pathfinder Exists</h2>
           <p className="text-sm sm:text-base text-slate-600 dark:text-slate-400 leading-relaxed">
-            Breaking into technology can feel overwhelming. Learners often face several recurring hurdles:
+            Common roadblocks learners face when starting out in tech:
           </p>
         </div>
 
@@ -67,7 +68,7 @@ export default function PathfinderAboutSection() {
             </div>
             <h3 className="font-bold text-slate-900 dark:text-white text-base">Direction Overload</h3>
             <p className="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-              Not knowing which specific technology career to pursue among dozens of emerging specialisations.
+              Too many tech roles and specialisations without a clear starting point.
             </p>
           </div>
 
@@ -77,7 +78,7 @@ export default function PathfinderAboutSection() {
             </div>
             <h3 className="font-bold text-slate-900 dark:text-white text-base">Path Ambiguity</h3>
             <p className="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-              Struggling to understand the exact differences, skill overlaps, and daily realities between career tracks.
+              Unclear differences in skills, difficulty, and day-to-day work across tracks.
             </p>
           </div>
 
@@ -87,7 +88,7 @@ export default function PathfinderAboutSection() {
             </div>
             <h3 className="font-bold text-slate-900 dark:text-white text-base">Scattered Resources</h3>
             <p className="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-              Finding reliable courses, verified learning roadmaps, and structured tutorials without endless searching.
+              Fragmented courses and roadmaps spread across dozens of sites.
             </p>
           </div>
 
@@ -97,7 +98,7 @@ export default function PathfinderAboutSection() {
             </div>
             <h3 className="font-bold text-slate-900 dark:text-white text-base">Hidden Opportunities</h3>
             <p className="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-              Missing out on relevant internships, scholarships, and bootcamp cohorts due to fragmented information.
+              Internships, scholarships, and bootcamps are easy to miss until deadlines pass.
             </p>
           </div>
 
@@ -107,7 +108,7 @@ export default function PathfinderAboutSection() {
             </div>
             <h3 className="font-bold text-slate-900 dark:text-white text-base">Entry-Level Barricades</h3>
             <p className="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-              Having difficulty understanding genuine entry-level job requirements versus unrealistic employer expectations.
+              Separating realistic entry-level skills from inflated job descriptions.
             </p>
           </div>
         </div>
@@ -125,7 +126,7 @@ export default function PathfinderAboutSection() {
           </h2>
           
           <p className="text-base sm:text-lg text-slate-600 dark:text-slate-300 leading-relaxed max-w-2xl mx-auto">
-            We aim to make career exploration and learning opportunities easier to access by bringing useful, organised, and relevant information together in one clean, reliable platform.
+            We organize career paths, skills, and verified opportunities into one clear starting point so learners can move forward with confidence.
           </p>
         </div>
       </section>
@@ -136,7 +137,7 @@ export default function PathfinderAboutSection() {
           <span className="text-xs font-bold text-blue-600 dark:text-blue-400 uppercase tracking-widest">Platform Capabilities</span>
           <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight">How Pathfinder Helps</h2>
           <p className="text-sm sm:text-base text-slate-600 dark:text-slate-400">
-            Four core pillars designed to guide your journey from curiosity to capability.
+            Four steps from curiosity to action.
           </p>
         </div>
 
@@ -149,11 +150,11 @@ export default function PathfinderAboutSection() {
               </div>
               <h3 className="text-xl font-bold text-slate-900 dark:text-white">Explore Careers</h3>
               <p className="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-                Discover diverse technology fields, understand their core responsibilities, and explore specialisations that match your interests.
+                Browse technology roles, core responsibilities, and specialisations.
               </p>
             </div>
             <div className="pt-4 border-t border-slate-100 dark:border-slate-800 text-xs font-semibold text-blue-600 dark:text-blue-400 flex items-center gap-1.5">
-              <span>Comprehensive field breakdowns</span>
+              <span>Role & specialisation guides</span>
             </div>
           </div>
 
@@ -164,11 +165,11 @@ export default function PathfinderAboutSection() {
               </div>
               <h3 className="text-xl font-bold text-slate-900 dark:text-white">Compare Paths</h3>
               <p className="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-                Understand required skills, learning difficulty levels, market demand, and realistic career prospects across different tracks.
+                Compare required skills, difficulty, demand, and career fit across tracks.
               </p>
             </div>
             <div className="pt-4 border-t border-slate-100 dark:border-slate-800 text-xs font-semibold text-blue-600 dark:text-blue-400 flex items-center gap-1.5">
-              <span>Side-by-side skill analysis</span>
+              <span>Side-by-side track comparison</span>
             </div>
           </div>
 
@@ -179,11 +180,11 @@ export default function PathfinderAboutSection() {
               </div>
               <h3 className="text-xl font-bold text-slate-900 dark:text-white">Find Opportunities</h3>
               <p className="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-                Discover curated courses, bootcamps, internships, and educational scholarships to support your professional growth.
+                Access curated courses, bootcamps, internships, and scholarships.
               </p>
             </div>
             <div className="pt-4 border-t border-slate-100 dark:border-slate-800 text-xs font-semibold text-blue-600 dark:text-blue-400 flex items-center gap-1.5">
-              <span>Verified learning programs</span>
+              <span>Curated programs & listings</span>
             </div>
           </div>
 
@@ -194,11 +195,11 @@ export default function PathfinderAboutSection() {
               </div>
               <h3 className="text-xl font-bold text-slate-900 dark:text-white">Plan Your Learning</h3>
               <p className="text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-                Follow structured learning roadmaps, identify essential milestones, and take confident steps toward your future career.
+                Follow step-by-step roadmaps and milestones toward your target role.
               </p>
             </div>
             <div className="pt-4 border-t border-slate-100 dark:border-slate-800 text-xs font-semibold text-blue-600 dark:text-blue-400 flex items-center gap-1.5">
-              <span>Step-by-step roadmaps</span>
+              <span>Structured learning milestones</span>
             </div>
           </div>
 
@@ -213,7 +214,7 @@ export default function PathfinderAboutSection() {
             <span className="text-xs font-bold text-blue-600 dark:text-blue-400 uppercase tracking-widest">Audience</span>
             <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight">Who Is Pathfinder For?</h2>
             <p className="text-sm sm:text-base text-slate-600 dark:text-slate-400">
-              Built for anyone seeking clarity and direction in the technology landscape.
+              Built for anyone seeking clarity in tech.
             </p>
           </div>
 
@@ -225,7 +226,7 @@ export default function PathfinderAboutSection() {
               </div>
               <h3 className="font-bold text-slate-900 dark:text-white text-base">Beginners Exploring Tech</h3>
               <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-                Individuals curious about technology careers who need a clear starting point without technical jargon.
+                Newcomers looking for a clear starting point without jargon.
               </p>
             </div>
 
@@ -233,9 +234,9 @@ export default function PathfinderAboutSection() {
               <div className="w-10 h-10 rounded-xl bg-blue-50 dark:bg-blue-950/40 text-blue-600 dark:text-blue-400 flex items-center justify-center border border-blue-100 dark:border-blue-900/50">
                 <Users className="w-5 h-5" />
               </div>
-              <h3 className="font-bold text-slate-900 dark:text-white text-base">Students & Recent Graduates</h3>
+              <h3 className="font-bold text-slate-900 dark:text-white text-base">Students & Graduates</h3>
               <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-                Academic graduates looking to bridge the gap between classroom theory and industry expectations.
+                Bridging academic study with practical industry expectations.
               </p>
             </div>
 
@@ -245,7 +246,7 @@ export default function PathfinderAboutSection() {
               </div>
               <h3 className="font-bold text-slate-900 dark:text-white text-base">Self-Taught Learners</h3>
               <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-                Independent learners who want structured roadmaps and verified resources rather than random tutorials.
+                Independent learners seeking structured paths over random tutorials.
               </p>
             </div>
 
@@ -255,7 +256,7 @@ export default function PathfinderAboutSection() {
               </div>
               <h3 className="font-bold text-slate-900 dark:text-white text-base">Career Changers</h3>
               <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-                Professionals transitioning from non-tech backgrounds seeking transferable skill insights and entry requirements.
+                Professionals transitioning into tech with transferable skills.
               </p>
             </div>
 
@@ -265,7 +266,7 @@ export default function PathfinderAboutSection() {
               </div>
               <h3 className="font-bold text-slate-900 dark:text-white text-base">Opportunity Seekers</h3>
               <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-                Anyone actively searching for structured learning opportunities, bootcamps, internships, and grants.
+                Applicants tracking bootcamps, internships, and funding programs.
               </p>
             </div>
 
@@ -280,7 +281,7 @@ export default function PathfinderAboutSection() {
           <span className="text-xs font-bold text-blue-600 dark:text-blue-400 uppercase tracking-widest">Our Values</span>
           <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight">Our Principles</h2>
           <p className="text-sm sm:text-base text-slate-600 dark:text-slate-400">
-            The foundational standards that guide every feature and recommendation on Pathfinder.
+            Standards that shape Pathfinder.
           </p>
         </div>
 
@@ -292,7 +293,7 @@ export default function PathfinderAboutSection() {
             </div>
             <h3 className="font-bold text-slate-900 dark:text-white text-base">Accessibility</h3>
             <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-              Making useful career and learning information easier to find for everyone, everywhere.
+              Clear career and learning info open to everyone.
             </p>
           </div>
 
@@ -302,7 +303,7 @@ export default function PathfinderAboutSection() {
             </div>
             <h3 className="font-bold text-slate-900 dark:text-white text-base">Clarity</h3>
             <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-              Presenting complex career data, skills, and roadmaps in an understandable, digestible way.
+              Simple, structured breakdowns of roles and skills.
             </p>
           </div>
 
@@ -312,7 +313,7 @@ export default function PathfinderAboutSection() {
             </div>
             <h3 className="font-bold text-slate-900 dark:text-white text-base">Transparency</h3>
             <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-              Distinguishing verified facts from estimates and clearly communicating resource sources.
+              Honest details on sources, status, and fit.
             </p>
           </div>
 
@@ -322,14 +323,80 @@ export default function PathfinderAboutSection() {
             </div>
             <h3 className="font-bold text-slate-900 dark:text-white text-base">Practicality</h3>
             <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
-              Focusing strictly on real-world skills, actionable learning resources, and genuine opportunities.
+              Actionable skills and real opportunities first.
             </p>
           </div>
 
         </div>
       </section>
 
-      {/* 7. Closing CTA — Take Action */}
+      {/* 7. Companion Apps */}
+      <section className="py-20 px-4 sm:px-6 lg:px-8 bg-white dark:bg-slate-900 border-t border-slate-200 dark:border-slate-800">
+        <div className="max-w-6xl mx-auto space-y-12">
+          <div className="text-center space-y-2 max-w-2xl mx-auto">
+            <span className="text-xs font-bold text-blue-600 dark:text-blue-400 uppercase tracking-widest">Companion Apps</span>
+            <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight">Tools That Pair With Pathfinder</h2>
+            <p className="text-sm sm:text-base text-slate-600 dark:text-slate-400">
+              Explore additional resources, study support, and focus tools—some courses, internships, bootcamps, and scholarships also overlap with Pathfinder.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div className="p-6 rounded-2xl bg-slate-50 dark:bg-slate-950/50 border border-slate-200/90 dark:border-slate-800 shadow-sm flex flex-col justify-between space-y-4">
+              <div className="space-y-3">
+                <h3 className="font-bold text-slate-900 dark:text-white text-base">Elevate</h3>
+                <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                  A learning resource discovery platform helping students and beginners find quality courses and learning materials across different tech fields.
+                </p>
+              </div>
+              <a
+                href="https://elevate-learning-resources.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 text-xs font-bold text-blue-600 dark:text-blue-400 hover:underline"
+              >
+                Open Elevate <ExternalLink className="w-3.5 h-3.5" />
+              </a>
+            </div>
+
+            <div className="p-6 rounded-2xl bg-slate-50 dark:bg-slate-950/50 border border-slate-200/90 dark:border-slate-800 shadow-sm flex flex-col justify-between space-y-4">
+              <div className="space-y-3">
+                <h3 className="font-bold text-slate-900 dark:text-white text-base">AI Study Buddy</h3>
+                <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                  An AI-powered learning assistant that helps users understand topics, ask questions, and get explanations.
+                </p>
+              </div>
+              <a
+                href="https://ai-study-buddy-blue.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 text-xs font-bold text-blue-600 dark:text-blue-400 hover:underline"
+              >
+                Open AI Study Buddy <ExternalLink className="w-3.5 h-3.5" />
+              </a>
+            </div>
+
+            <div className="p-6 rounded-2xl bg-slate-50 dark:bg-slate-950/50 border border-slate-200/90 dark:border-slate-800 shadow-sm flex flex-col justify-between space-y-4">
+              <div className="space-y-3">
+                <h3 className="font-bold text-slate-900 dark:text-white text-base">Focus Board</h3>
+                <p className="text-xs sm:text-sm text-slate-600 dark:text-slate-400 leading-relaxed">
+                  A productivity dashboard for organizing tasks, setting goals, and tracking progress to stay focused and consistent.
+                </p>
+              </div>
+              <a
+                href="https://focus-board-for-me.vercel.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 text-xs font-bold text-blue-600 dark:text-blue-400 hover:underline"
+              >
+                Open Focus Board <ExternalLink className="w-3.5 h-3.5" />
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* 8. Closing CTA — Take Action */}
       <section className="py-24 px-4 sm:px-6 lg:px-8 bg-blue-600 dark:bg-blue-900 text-white relative overflow-hidden">
         <div className="absolute inset-0 bg-[radial-gradient(#ffffff_1px,transparent_1px)] [background-size:24px_24px] opacity-10 pointer-events-none" />
         
@@ -343,8 +410,8 @@ export default function PathfinderAboutSection() {
           </p>
           
           <div className="pt-2">
-            <a href='/explore'
-              
+            <a
+              href="/explore"
               className="inline-flex items-center justify-center gap-2.5 px-8 py-4 rounded-xl bg-white text-blue-700 hover:bg-blue-50 font-bold text-sm shadow-xl transition transform hover:-translate-y-0.5 active:translate-y-0"
             >
               Explore Careers <ArrowRight className="w-4 h-4" />
