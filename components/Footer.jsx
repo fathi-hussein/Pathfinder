@@ -72,7 +72,7 @@ export default function Footer() {
             <h4 className="text-white font-semibold text-sm tracking-wide">Categories</h4>
             <ul className="space-y-2">
               <li>
-                <Link href="/explore/Web-development" className="hover:text-white transition">Web Development</Link>
+                <Link href="/explore/web-development" className="hover:text-white transition">Web Development</Link>
               </li>
               <li>
                 <Link href="/explore/Cyber-security" className="hover:text-white transition">Cyber Security</Link>
