@@ -815,7 +815,7 @@ const ROADMAP_STEPS = [
 
 const RELATED_CAREERS = [
   {
-    href:'/explore/Cyber-security',
+    href:'/explore/cyber-security',
     name: 'Security & Defense',
     title: 'Cybersecurity →',
     description: 'Network security, ethical hacking, and vulnerability testing.'
@@ -827,10 +827,10 @@ const RELATED_CAREERS = [
     description:'Machine learning models, prompt engineering, and LLM APIs.'
   },
   {
-    href:'/explore/Data-science',
-    name: 'Analytics & Python',
-    title: 'Data Science →',
-    description:'Data analysis, statistical modeling, and business insights.'
+  name: 'Design →',
+  href: '/explore/design',
+  title: 'UI/UX & Creativity',
+  description: 'User interface design, user experience, and visual design principles.'
   }
 ]
 

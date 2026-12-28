@@ -39,7 +39,7 @@ export default function Page() {
     {
       id: 'cybersecurity',
       title: 'Cybersecurity',
-      href: '/explore/Cyber-security',
+      href: '/explore/cyber-security',
       count: '10+ Resources',
       desc: 'Ethical hacking, network security, and defense.',
       icon: ShieldAlert,
@@ -47,7 +47,7 @@ export default function Page() {
     {
       id: 'ai',
       title: 'Artificial Intelligence',
-      href: '/explore/AI',
+      href: '/explore/ai',
       count: '9+ Resources',
       desc: 'Machine learning, prompt engineering, and LLMs.',
       icon: BrainCircuit,
@@ -55,7 +55,7 @@ export default function Page() {
     {
       id: 'data-science',
       title: 'Data Science',
-      href: '/explore/Data-science',
+      href: '/explore/data-science',
       count: '11+ Resources',
       desc: 'Data analysis, visualization, and Python tools.',
       icon: Database,
@@ -63,7 +63,7 @@ export default function Page() {
     {
       id: 'design',
       title: 'Design & UI/UX',
-      href: '/explore/Design',
+      href: '/explore/design',
       count: '12+ Resources',
       desc: 'User research, wireframing, and interface design.',
       icon: Palette,
@@ -72,7 +72,7 @@ export default function Page() {
       id: 'other',
       title: 'Other Skills',
       href: '/explore/other-skills',
-      count: '0 Resources',
+      count: '9+ Resources',
       desc: 'Cloud computing, DevOps, and soft skills.',
       icon: Layers,
     },

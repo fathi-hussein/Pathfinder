@@ -711,22 +711,23 @@ const RELATED_CAREERS = [
     title:'Frontend & Backend',
     name:'Web Development →',
     desc:'Build applications, responsive UIs, and server REST APIs.',
-    href:"/web-development"
+    href:"/explore/web-development"
   },
   {
     id:2,
     title:'Data & Intelligence',
     name:'Artificial Interligence →',
     desc:'Machine learning models, prompt engineering, and LLM APIs.',
-    href:"/AI"
+    href:"/explore/ai"
   },
   {
     id:3,
     title:'Analytics & Python',
     name:'Data Science →',
     desc:'Data analysis, statistical modeling, and business insights.',
-    href:"/Data-science"
+    href:"/explore/data-science"
   }
+  
 ]
 
 export default function DesignCategoryPage() {

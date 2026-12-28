@@ -6,8 +6,8 @@ import { useState, useEffect } from "react";
 import { ArrowRight, ArrowUpRight } from "lucide-react";
 import './globals.css';
 import Image from "next/image";
-import hero from '@/public/hero3.jpg'; // Your light mode image
-import darkHero from '@/public/dark-hero.jpg'; // Your dark mode image
+import hero from "@/public/Designer.png"
+
 
 function Page() {
   const [isDarkMode, setIsDarkMode] = useState(false);
@@ -50,8 +50,7 @@ function Page() {
             </h1>
 
             <p className="mt-7 text-lg leading-8 text-slate-600 dark:text-slate-300 max-w-lg">
-              Find courses, scholarships and career opportunities
-              that bring your ambitions closer to reality.
+              Discover tech careers, compare opportunities, and find the skills and paths to build your future.
             </p>
 
             {/* Buttons */}
@@ -89,8 +88,8 @@ function Page() {
             <div className="absolute w-72 h-72 sm:w-96 sm:h-96 bg-blue-200/40 dark:bg-blue-600/15 rounded-full blur-3xl"></div>
 
             <Image
-              src={isDarkMode ? darkHero : hero}
-              alt="Young woman learning with a laptop"
+              src={hero}
+              alt="3D illustration of a professional navigating glowing pathways connecting five technology careers, with floating panels displaying career opportunities, skills, salaries, and learning milestones."
               className="relative z-10 w-full max-w-lg object-contain transition-opacity duration-300"
             />
 

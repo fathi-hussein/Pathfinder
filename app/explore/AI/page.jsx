@@ -937,14 +937,14 @@ const RELATED_CAREER = [
     desc: 'Build responsive UIs, full-stack apps, and server REST APIs.'
   },
   {
-    name: 'Cybersecurity →',
-    title: 'Security & Defense',
-    href: '/explore/Cyber-security',
-    desc: 'Network security, ethical hacking, and vulnerability testing.'
+  name: 'Design →',
+  href: '/explore/design',
+  title: 'UI/UX & Creativity',
+  desc: 'User interface design, user experience, and visual design principles.'
   },
   {
     name: 'Data Science →',
-    href: '/explore/Data-science',
+    href: '/explore/data-science',
     title:'Analytics & Python' ,
     desc: 'Data analysis, statistical modeling, and business insights.'
   }

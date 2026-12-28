@@ -1639,14 +1639,14 @@ const RELATED_CAREERS = [
     title:'Data & Intelligence',
     name:'Artificial Interligence →',
     desc:'Machine learning models, prompt engineering, and LLM APIs.',
-    href:'/explore/AI'
+    href:'/explore/ai'
   },
   {
     id:3,
     title:'Analytics & Python',
     name:'Data Science →',
     desc:'Data analysis, statistical modeling, and business insights.',
-    href:'/explore/Data-science'
+    href:'/explore/data-science'
   }
 ]
 
