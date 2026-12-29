@@ -821,7 +821,7 @@ const RELATED_CAREERS = [
     description: 'Network security, ethical hacking, and vulnerability testing.'
   },
   {
-    href:'/explore/AI',
+    href:'/explore/ai',
     name: 'Data & Intelligence',
     title: 'Artificial Intelligence →',
     description:'Machine learning models, prompt engineering, and LLM APIs.'
