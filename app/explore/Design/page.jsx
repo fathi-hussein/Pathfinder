@@ -736,8 +736,7 @@ export default function DesignCategoryPage() {
   const [oppTab, setOppTab] = useState('All');
   const [priceFilter, setPriceFilter] = useState('All');
   const [locationFilter, setLocationFilter] = useState('All');
-  const [searchQuery, setSearchQuery] = useState('');
-
+  
   // Selected Career Object
   const currentCareer = useMemo(() => {
     return DESIGN_CAREERS.find((c) => c.id === selectedCareerId) || DESIGN_CAREERS[0];
